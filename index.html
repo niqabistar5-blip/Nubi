@@ -16,7 +16,7 @@ body{background:var(--bg);color:var(--d);min-height:100vh}
 .btn{border:1px solid var(--s);border-radius:12px;padding:8px 12px;background:var(--c)}
 .main{background:var(--p);color:#fff;border-radius:99px;padding:11px 18px}
 input,select{border:1px solid var(--s);border-radius:12px;padding:8px;background:var(--c);color:var(--d);min-width:0}
-.full{background:var(--full)}.half{background:var(--half)}.on{box-shadow:0 0 0 2px #c77ddd,0 0 18px #e2aef2;border-radius:12px}
+.full{background:var(--full)}.half{background:var(--half)}.on{background:var(--half);box-shadow:0 0 0 2px var(--full),0 0 18px var(--full);border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .blur5{filter:blur(7px)}
 .fx i{position:absolute;top:-8%;width:14px;height:14px;border-radius:80% 0;background:#f9b8dc;animation:fall 11s linear infinite}
 .night i{width:3px;height:3px;background:#fff;border-radius:9px}.nature i{background:#a7e3b4}
@@ -68,7 +68,7 @@ function Dialog(){const Area='textarea';const[d,set]=useState(null),[v,setV]=use
  return <div className="fixed inset-0 z-[60] flex items-center justify-center p-6 bg-purple-900/40"><form className="card w-full max-w-xs p-5 space-y-3 text-center shadow-2xl" onSubmit={e=>{e.preventDefault();end(true)}}><div className="flex justify-center"><Lotus s={54}/></div><p className="font-bold">{d.msg}</p>{d.input&&(d.area?<Area autoFocus className="w-full h-32 card p-2" value={v} onChange={e=>setV(e.target.value)}/>:<input autoFocus className="w-full" value={v} onChange={e=>setV(e.target.value)}/>)}<div className="flex gap-2">{d.cancel&&<button type="button" className="btn flex-1" onClick={()=>end(false)}>Cancelar</button>}<button className="main flex-1">Aceptar</button></div></form></div>}
 
 const Ico=({d,s=24,c='currentColor'})=><svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke={c} strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="inline-block align-middle"><path d={d}/></svg>;
-const I={play:'M8 5v14l11-7z',star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',mark:'M6 3h12v18l-6-4-6 4z',pen:'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3',copy:'M9 9h11v12H9zM5 15H4V3h11v2',send:'M4 12l16-8-6 17-3-7z',del:'M4 7h16M9 7V4h6v3m-9 0 1 14h10l1-14',book:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14',bars:'M5 20v-6M12 20V4M19 20v-10',gear:'M12 9a3 3 0 100 6 3 3 0 000-6zm0-6v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.800-2.100 2.100M7.700 16.300l-2.100 2.100',mic:'M12 3a3 3 0 00-3 3v5a3 3 0 006 0V6a3 3 0 00-3-3zM5 11a7 7 0 0014 0M12 18v3',head:'M4 18v-6a8 8 0 0116 0v6M4 14h3v6H4zm13 0h3v6h-3z'};
+const I={brain:'M12 5a3 3 0 00-6 1 3 3 0 00-2 5 3 3 0 002 6 3 3 0 006 1zm0 0a3 3 0 016 1 3 3 0 012 5 3 3 0 01-2 6 3 3 0 01-6 1zm0 0v13',target:'M12 3a9 9 0 100 18 9 9 0 000-18zm0 4a5 5 0 100 10 5 5 0 000-10zm0 4v2',clock:'M12 3a9 9 0 100 18 9 9 0 000-18zm0 4v5l4 2',note:'M6 3h13v18H6zM3 7h5M3 12h5M3 17h5M11 8h5M11 12h5',trophy:'M8 4h8v6a4 4 0 01-8 0zM8 6H4c0 4 2 5 4 5m8-5h4c0 4-2 5-4 5m-4 3v4m-4 3h8',play:'M8 5v14l11-7z',star:'M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z',mark:'M6 3h12v18l-6-4-6 4z',pen:'M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3',copy:'M9 9h11v12H9zM5 15H4V3h11v2',send:'M4 12l16-8-6 17-3-7z',del:'M4 7h16M9 7V4h6v3m-9 0 1 14h10l1-14',book:'M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14',bars:'M5 20v-6M12 20V4M19 20v-10',gear:'M12 9a3 3 0 100 6 3 3 0 000-6zm0-6v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.800-2.100 2.100M7.700 16.300l-2.100 2.100',mic:'M12 3a3 3 0 00-3 3v5a3 3 0 006 0V6a3 3 0 00-3-3zM5 11a7 7 0 0014 0M12 18v3',head:'M4 18v-6a8 8 0 0116 0v6M4 14h3v6H4zm13 0h3v6h-3z'};
 const simple=x=>x.normalize('NFD').toLowerCase().replace(/[^a-z0-9]/g,'').replace(/(.)\1+/g,'$1');
 function findQ(Q,v,cur){v=v.trim();if(!v)return[];const out=[],add=(s,a)=>{if(Q[s-1]&&(!a||(a>0&&a<=Q[s-1].a.length)))out.push({s,a,label:`${s}. ${Q[s-1].name}`+(a?` · aleya ${a}`:'')})};
  const m=v.match(/^(.*?)[\s:]+(\d+)$/),name=m?m[1]:v,aya=m?+m[2]:0,k=simple(name),ar=/[\u0600-\u06ff]/.test(name)?norm(name):'';
@@ -103,7 +103,7 @@ function Lists({lists,setLists,Q,open,setSheet,play}){
   {l.items.map((x,k)=><div key={k}><div className="flex items-center text-sm"><span className="flex-1">{k+1}. {Q[x.s-1].name}{rango(x)} · {nm(x.r)}</span>{dots(k)}</div>{menu===k&&<div className="flex gap-2"><button className="btn flex-1" disabled={!k} onClick={()=>{const c=[...l.items];[c[k-1],c[k]]=[c[k],c[k-1]];up(c)}}>Subir</button><button className="btn flex-1" onClick={()=>up(l.items.filter((_,j)=>j!=k))}>Quitar surah</button></div>}</div>)}
   <button className="btn w-full" onClick={()=>setSheet({type:'pickR',i:open})}>＋ Añadir surahs</button>
   {it&&<><label className="block text-sm">Empezar desde la surah<select className="w-full" value={from} onChange={e=>{setFrom(+e.target.value);setAya(1)}}>{l.items.map((x,k)=><option key={k} value={k}>{k+1}. {Q[x.s-1].name}</option>)}</select></label>
-   {TIEMPOS[it.r]?.[it.s]&&<label className="block text-sm">Desde la aleya (1 a {max})<input className="w-full" type="number" min="1" max={max} value={aya} onChange={e=>setAya(e.target.value)}/></label>}
+   {TIEMPOS[it.r]?.[it.s]&&<label className="block text-sm">Desde la aleya<select className="w-full" value={aya} onChange={e=>setAya(+e.target.value)}>{Array.from({length:(it.s2&&it.s2!=it.s?max:it.to||max)-(it.from||1)+1},(_,i)=><option key={i} value={(it.from||1)+i}>{(it.from||1)+i}</option>)}</select></label>}
    <div className="flex gap-2 text-sm">{toggle(shuffle,setShuffle,'Modo Aleatorio')}{toggle(loop,setLoop,'Repetir en bucle')}</div>
    <button className="main w-full text-lg" onClick={()=>play(l,{shuffle,loop,first:from||aya>1?it:null,aya:Math.max(1,Math.min(+aya||1,max))})}>▶ Reproducir Lista</button></>}
  </Sheet>}
@@ -120,16 +120,25 @@ function Admin({days,ext,close}){
  const toggle=()=>{const v=!ram;setRam(v);localStorage.setItem('nubi_ramadan',v?'1':'');db&&db.doc('nubi/config').set({ramadan:v},{merge:true}).catch(()=>aviso('Solo se cambió en este dispositivo'))};
  return <Sheet title="Impacto Global de Nubi 🌸" close={close}><p className="text-xs">{db?'Datos de Firebase (activas en 7 días)':'Firebase sin configurar: estos datos son solo de este dispositivo'}</p><div className="grid grid-cols-2 gap-2 text-sm">{[['Páginas leídas',g.pages.toFixed(1)],['Aleyas',g.read],['Hasanat estimadas',g.hasanat.toLocaleString('es')],['Usuarias activas',g.users]].map(([l,v])=><div key={l} className="btn"><b>{v}</b><br/>{l}</div>)}</div><button className={(ram?'main':'btn')+' w-full'} aria-pressed={ram} onClick={toggle}>Modo Ramadán (x70): {ram?'activado':'desactivado'}</button></Sheet>}
 
-function PickS({Q,r,items,add,close}){const[sel,setSel]=useState(null),[from,setFrom]=useState(1),[to,setTo]=useState(1);
- const inp=(v,set,l)=><label className="text-xs">{l}<input className="w-full" type="number" min="1" max={sel.a.length} value={v} onChange={e=>set(e.target.value)}/></label>;
- return <Sheet title="Surahs: toca en el orden deseado" close={close}>{Q.map(s=><div key={s.n}><button className="btn w-full text-left" onClick={()=>{setSel(sel?.n==s.n?null:s);setFrom(1);setTo(s.a.length)}}>{s.n}. {s.name} {items.some(x=>x.s==s.n&&x.r==r)&&'✓'}{TIEMPOS[r]?.[s.n]&&' · sincronizada'}</button>
-  {sel?.n==s.n&&<div className="card p-2 space-y-2">{TIEMPOS[r]?.[s.n]?<div className="grid grid-cols-2 gap-2">{inp(from,setFrom,'De la aleya')}{inp(to,setTo,'A la aleya')}</div>:<p className="text-xs">Sin tiempos: se añade la surah entera.</p>}<button className="main w-full" onClick={()=>{const f=Math.max(1,Math.min(+from||1,s.a.length)),t=Math.max(f,Math.min(+to||s.a.length,s.a.length));add(TIEMPOS[r]?.[s.n]?{r,s:s.n,from:f,to:t}:{r,s:s.n});setSel(null)}}>Añadir a la lista</button></div>}</div>)}</Sheet>}
-const rango=x=>x.from?` (${x.from}-${x.to})`:'';
+function PickS({Q,r,items,add,close}){const any=Object.keys(TIEMPOS[r]||{}).some(k=>+k),only=any?s=>TIEMPOS[r][s.n]:null,first=(only?Q.find(only):Q[0]).n;
+ const[v,setV]=useState({s1:first,a1:1,s2:first,a2:Q[first-1].a.length}),[n,setN]=useState(0);
+ return <Sheet title="Añadir tramo a la lista" close={close}><RangePick Q={Q} v={v} set={setV} only={only}/>{!any&&<p className="text-xs">Este recitador no tiene tiempos: se añaden las surahs enteras.</p>}
+  <button className="main w-full" onClick={()=>{if(any&&!has(r,needOf(v)))return aviso('A este recitador le falta alguna surah de ese tramo');add({r,s:v.s1,from:v.a1,s2:v.s2,to:v.a2});setN(n+1)}}>Añadir a la lista</button><p className="text-sm text-center">{n?`Tramos añadidos: ${n}`:''}</p><button className="btn w-full" onClick={close}>Listo</button></Sheet>}
+const rango=x=>!x.from?'':x.s2&&x.s2!=x.s?` (${x.from} → surah ${x.s2}:${x.to})`:` (${x.from}-${x.to})`;
 
-function Reciters({pick,close}){const[q,setQ]=useState(''),[fav,setFav]=useLS('favs2',[]),[folders,setFolders]=useLS('folders',[]),[saving,setSaving]=useState(false);
+const has=(r,need)=>need.every(s=>TIEMPOS[r]?.[s]);
+const needOf=v=>Array.from({length:Math.max(1,(+v.s2||+v.s1)-v.s1+1)},(_,i)=>+v.s1+i);
+function RangePick({Q,v,set,only}){const len=s=>Q[s-1].a.length,list=only?Q.filter(only):Q;
+ const up=(k,x)=>{const n={...v,[k]:+x};if(k=='s1'){n.a1=1;if(n.s2<=n.s1){n.s2=n.s1;n.a2=len(n.s1)}}if(k=='s2')n.a2=len(n.s2);if(n.s1==n.s2&&n.a2<n.a1)n.a2=n.a1;set(n)};
+ const sel=(k,label,opts)=><label className="text-xs flex flex-col">{label}<select value={v[k]} onChange={e=>up(k,e.target.value)}>{opts}</select></label>;
+ const su=min=>list.filter(s=>s.n>=min).map(s=><option key={s.n} value={s.n}>{s.n}. {s.name}</option>);
+ const ay=(s,min=1)=>Array.from({length:len(s)-min+1},(_,i)=><option key={i} value={min+i}>{min+i}</option>);
+ return <div className="grid grid-cols-2 gap-2">{sel('s1','Desde Surah',su(1))}{sel('a1','Aleya',ay(v.s1))}{sel('s2','Hasta Surah',su(v.s1))}{sel('a2','Aleya',ay(v.s2,v.s1==v.s2?v.a1:1))}</div>}
+
+function Reciters({pick,close,need}){const[q,setQ]=useState(''),[fav,setFav]=useLS('favs2',[]),[folders,setFolders]=useLS('folders',[]),[saving,setSaving]=useState(false);
  const save=async r=>{const name=await pide('Nombre de tu lista'+(folders.length?' (tienes: '+folders.map(x=>x.name).join(', ')+')':''));setSaving(false);if(!name)return;setFolders(folders.some(x=>x.name==name)?folders.map(x=>x.name==name?{...x,recs:[...new Set([...x.recs,r])]}:x):[...folders,{name,recs:[r]}])};
  const row=r=><div key={r} className="flex border-b border-pink-100"><button className="flex-1 text-left py-2" onClick={()=>saving?save(r):pick(r)}>{nm(r)}</button><button className="px-3 text-amber-500 text-xl" aria-label="Favorito" onClick={()=>setFav(fav.includes(r)?fav.filter(x=>x!=r):[...fav,r])}>{fav.includes(r)?'★':'☆'}</button></div>;
- const f=RECS.filter(r=>nm(r).toLowerCase().includes(q.toLowerCase()));
+ const f=RECS.filter(r=>nm(r).toLowerCase().includes(q.toLowerCase())&&(!need||has(r,need)));
  const type=v=>{const solo=v==='nursolo05';if(!solo&&v!=='nurqalbi05')return setQ(v);localStorage.setItem(solo?'nubi_solo':'nubi_unlocked','1');syncRecs();setQ('');aviso('Recitadores desbloqueados')};
  return <Sheet title="Seleccionar recitador" close={close}><input className="w-full" placeholder="Buscar recitador..." value={q} onChange={e=>type(e.target.value)}/>
   <button className={(saving?'main':'btn')+' w-full'} onClick={()=>setSaving(!saving)}>{saving?'Toca el recitador que quieres guardar':'Guardar recitador en lista'}</button>
@@ -223,7 +232,7 @@ function Progreso({Q,mem,setMem,days,ext,setExt,marks,setMarks,go,add,notes,setN
   <div className="flex gap-1 text-xs">{[['Hoy',1],['3 días',3],['Semana',7],['Mes',30],['Total',0]].map(([l,n])=><button key={l} onClick={()=>setRange(n)} className={'flex-1 '+(range==n?'main !px-1':'btn !px-1')}>{l}</button>)}</div>
   <Box t="Mi Corán" open><div className="flex justify-between"><span><b className="text-3xl">{pc(F,'full').toFixed(1)}%</b><br/>Memorizado 100%</span><span className="text-right"><b className="text-3xl">{pc(F,'half').toFixed(1)}%</b><br/>A medias / En proceso</span></div><Bar f={pc(F,'full')} h={pc(F,'half')}/>
    <div className="grid grid-cols-2 gap-2 text-sm">{[['Hasanat estimadas',t.hasanat.toLocaleString('es')],['Dedicación',dur(t.secs)],['Recitación (ocultar)',dur(t.review)],['Páginas leídas',t.pages.toFixed(1)],['Aleyas leídas',t.read],['Búsquedas',t.q],['Insignias ganadas',B.filter(b=>b[2]).length+' insignias']].map(([l,v])=><div key={l} className="btn"><b>{v}</b><br/>{l}{l=='Hasanat estimadas'&&<button className="ml-1" aria-label="Hadiz" onClick={()=>aviso(HADIZ)}>ⓘ</button>}</div>)}</div></Box>
-  <div className="grid grid-cols-2 gap-2">{Object.keys(PAGES).map(k=><button key={k} className="card p-4 font-bold text-sm" onClick={()=>{setView(k);setF(empty)}}>{k}</button>)}</div>
+  <div className="grid grid-cols-2 gap-2">{Object.keys(PAGES).map(k=><button key={k} className="card p-4 font-bold text-sm" onClick={()=>{setView(k);setF(empty)}}><Ico d={I[{'Memorización y Revisión':'brain','Objetivos':'target','Actividad fuera de la app':'clock','Progreso por Juz’':'bars','Marcadores y Favoritas':'mark','Mis Notas':'note','Insignias':'trophy'}[k]]} s={30} c="var(--p)"/><br/>{k}</button>)}</div>
   {view&&<div className="fixed inset-0 z-30 overflow-auto p-3 pb-32 space-y-3" style={{background:'var(--bg)',paddingTop:'calc(12px + env(safe-area-inset-top))'}}><button data-back className="btn" onClick={()=>setView('')}>← Volver</button><h2 className="text-xl font-bold">{view}</h2>{PAGES[view]()}</div>}
  </main>}
 
@@ -294,7 +303,8 @@ function App(){
  const[notes,setNotes]=useLS('notes',{}),[favA,setFavA]=useLS('favA',[]),[vid,setVid]=useState(0);
  const[play,setPlay]=useState(null),[paused,setPaused]=useState(false),[immersive,setImm]=useState(false),[bg,setBg]=useState('petals'),[dl,setDl]=useState('');
  const au=useRef(new Audio()),P=useRef(null),urls=useRef({}),touch=useRef(null);
- const[vis,setVis]=useState(1);
+ const[vis,setVis]=useState(1),[hl,setHl]=useState(null);
+ useEffect(()=>{if(hl||play)setTimeout(()=>document.getElementById('a'+pos.a)?.scrollIntoView({block:'center',behavior:'smooth'}),150)},[taf,tab,mode]);
  const[bm,setBm]=useLS('bm',{q:mark||undefined});
  useEffect(()=>{window.nubiPlaying=!!play},[play]);
  useEffect(()=>{cloudStart()},[]);
@@ -318,7 +328,7 @@ function App(){
   try{if('serviceWorker' in navigator&&window.location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}},[]);
  useEffect(()=>{setTaf(null);setShown({});loadTaf(pos.s).then(setTaf).catch(()=>{})},[pos.s]);
  const turned=useRef(false);
- useEffect(()=>{if(!Q)return;if(turned.current){turned.current=false;return}setTimeout(()=>document.getElementById(pos.a>1?'a'+pos.a:'inicio')?.scrollIntoView({block:pos.a>1?'center':'start'}),80)},[Q,pos]);
+ useEffect(()=>{if(!Q)return;if(turned.current){turned.current=false;return}setTimeout(()=>document.getElementById(pos.a>1?'a'+pos.a:'inicio')?.scrollIntoView({block:pos.a>1?'center':'start',behavior:'smooth'}),80)},[Q,pos]);
 
  const stop=()=>{au.current.pause();P.current=null;setPlay(null);setImm(false)};
  const step=async i=>{const p=P.current;if(!p)return;const it=p.q[i];if(!it)return p.loop&&i>0?step(0):stop();p.i=i;p.busy=true;setPlay(it);setPaused(false);setPos({s:it.s,a:it.a});
@@ -326,25 +336,25 @@ function App(){
   if(!urls.current[k]){const b=await idb('audio/'+k);urls.current[k]=b?URL.createObjectURL(b):audioURL(k)}
   if(P.current!==p||p.i!=i)return;
   const t=TIEMPOS[it.r]?.[it.s]?.aleyas.find(x=>x.aleya==it.a);
-  const go=()=>{const from=t?t.start:0;if(A.paused||Math.abs(A.currentTime-from)>.6)A.currentTime=from;p.end=t?t.end:null;A.play().then(()=>p.busy=false).catch(()=>setPaused(true))};
+  const go=()=>{const from=t&&!(it.a==1&&(i==0||p.q[i-1].s!=it.s||p.q[i-1].item!==it.item))?t.start:0;if(A.paused||Math.abs(A.currentTime-from)>.6)A.currentTime=from;p.end=t?t.end:null;A.play().then(()=>p.busy=false).catch(()=>setPaused(true))};
   if(p.k!=k){p.k=k;A.src=urls.current[k];A.onloadedmetadata=go;A.onerror=()=>{aviso('Audio no disponible: '+nm(it.r)+', surah '+it.s);stop()}}else go()};
  useEffect(()=>{const A=au.current;const next=()=>{const p=P.current;if(!p||p.busy)return;const it=p.q[p.i];setShown(s=>({...s,[it.a]:true}));step(p.i+1)};
   const chk=()=>{const p=P.current;if(p&&!p.busy&&p.end&&A.currentTime>=p.end)next()};
   A.ontimeupdate=chk;A.onended=next;const t=setInterval(chk,60);return()=>clearInterval(t)});
- const start=(q,i=0,loop=false)=>{stop();P.current={q,i,loop};step(i)};
+ const start=(q,i=0,loop=false)=>{stopVoice();stop();P.current={q,i,loop};step(i)};
 
- const playRange=()=>{const s=pos.s,n=Q[s-1].a.length,A=Math.max(1,Math.min(+cfg.from||1,n)),B=Math.max(A,Math.min(+cfg.to||A,n)),X=Math.max(1,+cfg.x),Y=+cfg.y;
-  setMenu(null);setSheet(null);
-  if(!TIEMPOS[rec]?.[s])return start([{r:rec,s,a:0,label:'Surah completa (sin tiempos por aleya)'}]);
-  const q=[];for(let a=A;a<=B;a++){for(let x=1;x<=X;x++)q.push({r:rec,s,a,label:`Aleya ${a} (Rep. ${x}/${X})`});
-   if(Y>1&&((a-A+1)%Y==0||a==B)){const f=cfg.acc?A:A+Math.floor((a-A)/Y)*Y;for(let z=1;z<=cfg.z;z++)for(let c=f;c<=a;c++)q.push({r:rec,s,a:c,label:`Aleya ${c} · Bloque ${f}-${a} (${z}/${cfg.z})`})}}
+ const playRange=()=>{const X=Math.max(1,+cfg.x),Y=+cfg.y,list=flat(Q).slice(at(cfg.s1,cfg.a1),at(cfg.s2,cfg.a2)+1);
+  if(!list.length||!has(rec,needOf(cfg)))return aviso('Ningún recitador seleccionado tiene tiempos para todo ese tramo');setMenu(null);setSheet(null);
+  const q=[],put=(c,l)=>q.push({r:rec,s:c.s,a:c.a,label:`${Q[c.s-1].name} ${c.a} ${l}`});
+  list.forEach((c,k)=>{for(let x=1;x<=X;x++)put(c,`(Rep. ${x}/${X})`);if(Y>1&&((k+1)%Y==0||k==list.length-1)){const f=cfg.acc?0:k-(k%Y);for(let z=1;z<=cfg.z;z++)list.slice(f,k+1).forEach(b=>put(b,`· Bloque (${z}/${cfg.z})`))}});
   start(q)};
- const buildQ=items=>items.flatMap(x=>{const{r,s}=x,t=TIEMPOS[r]?.[s];return t?t.aleyas.filter(a=>!x.from||(a.aleya>=x.from&&a.aleya<=x.to)).map(a=>({r,s,a:a.aleya,item:x,label:`${Q[s-1].name} · Aleya ${a.aleya}`})):[{r,s,a:0,item:x,label:Q[s-1].name}]});
+ const at=(s,a)=>flat(Q).findIndex(x=>x.s==s&&x.a==a);
+ const buildQ=items=>items.flatMap(x=>{const r=x.r,s2=x.s2||x.s,seen={};return flat(Q).slice(at(x.s,x.from||1),at(s2,x.to||Q[s2-1].a.length)+1).flatMap(c=>{const t=TIEMPOS[r]?.[c.s];if(t)return t.aleyas.some(z=>z.aleya==c.a)?[{r,s:c.s,a:c.a,item:x,label:`${Q[c.s-1].name} · Aleya ${c.a}`}]:[];if(seen[c.s])return[];seen[c.s]=1;return[{r,s:c.s,a:0,item:x,label:Q[c.s-1].name}]})});
  const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
  const playList=(l,o={})=>{const base=l.items.filter(x=>RECS.includes(x.r));let items=o.shuffle?mix(base):base;if(o.shuffle&&o.first)items=[o.first,...items.filter(x=>x!==o.first)];
   const q=buildQ(items);if(!q.length)return;const i=o.first?Math.max(0,q.findIndex(c=>c.item===o.first&&(!c.a||c.a>=o.aya))):0;setSheet(null);start(q,i,o.loop);Object.assign(P.current,{base,shuffle:!!o.shuffle,name:l.name});setImm(true)};
  const toggleLoop=()=>{if(P.current){P.current.loop=!P.current.loop;setTick(x=>x+1)}};
- const toggleShuffle=()=>{const p=P.current;if(!p?.base)return;const cur=p.q[p.i];p.shuffle=!p.shuffle;p.q=buildQ(p.shuffle?[cur.item,...mix(p.base.filter(x=>x!==cur.item))]:p.base);p.i=Math.max(0,p.q.findIndex(c=>c.item===cur.item&&c.a==cur.a));setTick(x=>x+1)};
+ const toggleShuffle=()=>{const p=P.current;if(!p?.base)return;const cur=p.q[p.i];p.shuffle=!p.shuffle;p.q=buildQ(p.shuffle?[cur.item,...mix(p.base.filter(x=>x!==cur.item))]:p.base);p.i=Math.max(0,p.q.findIndex(c=>c.item===cur.item&&c.s==cur.s&&c.a==cur.a));setTick(x=>x+1)};
  const download=async()=>{try{setDl('Descargando…');await saveAudio(rec+'/'+p3(pos.s));delete urls.current[rec+'/'+p3(pos.s)];setDl('Guardado sin conexión ✓')}catch{setDl('No se pudo descargar')}};
  const local=async e=>{const f=e.target.files[0];if(!f)return;const k=rec+'/'+p3(pos.s);await idb('audio/'+k,f);delete urls.current[k];setDl('MP3 local guardado ✓')};
 
@@ -352,11 +362,25 @@ function App(){
  const hits=Q?findQ(Q,search,pos.s):[];
  const jump=h=>{if(!h)return;N.add({q:1});setSearch('');setTab('leer');setPos({s:h.s,a:h.a||undefined});if(!h.a)window.scrollTo(0,0)};
  const swipe=e=>{const t=touch.current;touch.current=null;if(!t)return;const dx=e.changedTouches[0].clientX-t.x,dy=e.changedTouches[0].clientY-t.y;if(Math.abs(dx)<60||Math.abs(dx)<1.5*Math.abs(dy))return;turn(dx>0?1:-1)};
- const turn=d=>{const F=flat(Q),i=F.findIndex(x=>x.s==pos.s&&x.a==(pos.a||1));if(i<0)return;const same=(a,b)=>F[a]&&F[b]&&F[a].p==F[b].p;let j=i;while(same(j+d,i))j+=d;j+=d;if(!F[j])return;while(d<0&&same(j-1,j))j--;turned.current=true;setMenu(null);setPos({s:F[j].s,a:F[j].a});window.scrollTo(0,0)};
- const mic=()=>{const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return aviso('Tu navegador no permite reconocimiento de voz. Prueba Chrome.');
-  const r=new R();r.lang='ar-SA';setDl('Escuchando…');r.onerror=()=>setDl('No te oí bien');
-  r.onresult=e=>{const h=grams(norm(e.results[0][0].transcript));let best={v:0};Q.forEach(s=>s.a.forEach((a,i)=>{const g=grams(norm(a.t));let c=0;h.forEach(x=>g.has(x)&&c++);const v=2*c/(h.size+g.size||1);if(v>best.v)best={v,s:s.n,a:i+1}}));
-   if(best.v>.3){N.add({q:1});setPos({s:best.s,a:best.a});setDl('')}else setDl('Sin coincidencia clara')};r.start()};
+ const turn=d=>{const F=flat(Q),i=F.findIndex(x=>x.s==pos.s&&x.a==(pos.a||1));if(i<0)return;const same=(a,b)=>F[a]&&F[b]&&F[a].p==F[b].p;let j=i;while(same(j+d,i))j+=d;j+=d;if(!F[j])return;while(d<0&&same(j-1,j))j--;turned.current=true;setHl(null);setMenu(null);setPos({s:F[j].s,a:F[j].a});window.scrollTo(0,0)};
+ const vr=useRef(null),[voice,setVoice]=useState(null);
+ const stopVoice=()=>{const v=vr.current;vr.current=null;if(v){v.r.abort();setVoice(null)}};
+ useEffect(()=>{if(tab!='leer')stopVoice()},[tab]);useEffect(()=>()=>vr.current?.r.abort(),[]);
+ const listen=(follow,s,a)=>{const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return aviso('Tu navegador no permite reconocimiento de voz. Prueba Chrome.');
+  stop();stopVoice();const F=flat(Q),words=t=>t.split(/\s+/).map(norm).filter(Boolean),W=F.map(c=>words(Q[c.s-1].a[c.a-1].t));
+  const run=(sp,aw,k)=>{for(let i=0;i+k<=sp.length;i++)for(let j=0;j+k<=aw.length;j++){let n=0;while(n<k&&sp[i+n]==aw[j+n])n++;if(n==k)return i+k}return-1};
+  const r=new R(),v={r,follow,used:0,i:at(s,a)};vr.current=v;r.lang='ar-SA';r.continuous=true;r.interimResults=true;
+  const go=i=>{const c=F[i];setVoice({follow,i});if(c){setPos({s:c.s,a:c.a});setHl(c.s+':'+c.a)}};
+  r.onresult=e=>{if(vr.current!==v)return;const all=words(Array.from(e.results,x=>x[0].transcript).join(' '));v.used=Math.min(v.used,all.length);
+   if(!follow){const tail=all.slice(-8);for(const k of [4,3]){const hits=[];W.forEach((aw,i)=>run(tail,aw,k)>=0&&hits.push(i));const i=hits.length==1?hits[0]:hits.find(h=>F[h].s==s);if(i!==undefined){N.add({q:1});stopVoice();setPos({s:F[i].s,a:F[i].a});setHl(F[i].s+':'+F[i].a);return}}return}
+   while(W[v.i]){const aw=W[v.i],sp=all.slice(v.used),k=Math.min(3,aw.length);let end=run(sp,aw.slice(-k),k);
+    if(end<0&&aw.length>3){let j=0,n=0;sp.forEach((w,x)=>{const h=aw.indexOf(w,j);if(h>=0){j=h+1;n++;if(n>=aw.length*.8&&end<0)end=x+1}})}
+    if(end<0)break;const c=F[v.i];setShown(x=>({...x,[c.a]:true}));v.used+=end;v.i++;go(v.i)}};
+  r.onerror=e=>{if(['not-allowed','service-not-allowed','audio-capture'].includes(e.error)){stopVoice();aviso('No pude usar el micrófono. Revisa el permiso.')}};
+  r.onend=()=>{if(vr.current===v){v.used=0;try{r.start()}catch(e){}}};
+  try{r.start()}catch(e){}follow?go(v.i):setVoice({follow})};
+ const skipVoice=()=>{const v=vr.current,c=v&&flat(Q)[v.i];if(!c)return;setShown(x=>({...x,[c.a]:true}));v.i++;const n=flat(Q)[v.i];setVoice({follow:true,i:v.i});if(n){setPos({s:n.s,a:n.a});setHl(n.s+':'+n.a)}};
+ const mic=()=>voice?stopVoice():listen(mode=='Ocultar',pos.s,pos.a||1);
  const share=async(t,doShare)=>{if(doShare&&navigator.share)return navigator.share({text:t}).catch(()=>{});await navigator.clipboard.writeText(t);setDl('Copiado ✓')};
 
  if(!user)return <Welcome enter={setUser}/>;
@@ -381,9 +405,9 @@ function App(){
   <div className="text-center text-xs py-2">Juz' {juz} · {pct}% {dl&&<button onClick={()=>setDl('')}> — {dl}</button>}</div>
   {others(true)}
   {S.a[0].p==S.a[(pos.a||1)-1]?.p&&<p id="inicio" className="text-center font-bold my-2" style={{scrollMarginTop:170}}>{S.ar}</p>}
-  {S.n!=1&&S.n!=9&&S.a[0].p==S.a[(pos.a||1)-1]?.p&&<div className="text-center my-4 py-1 border-y" style={{borderColor:'var(--full)'}}><div style={{color:'var(--p)'}}>﹏ ❁ ﹏</div><p className="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p></div>}
-  <div key={S.n+'-'+S.a[(pos.a||1)-1]?.p} className={'turn '+(mode=='Libro'?'ar text-justify':'space-y-6')} dir="rtl">{S.a.map((a,i)=>{if(a.p!=S.a[(pos.a||1)-1]?.p)return null;const n=i+1,on=menu==n||(play?.s==S.n&&play.a==n);
-   const span=<span id={'a'+n} onClick={()=>{if(mode=='Ocultar')return setShown({...shown,[n]:!shown[n]});setMenu(n);setPos({s:S.n,a:n})}} className={`cursor-pointer ${on?'on':''}`}><span className={mode=='Ocultar'&&!shown[n]?'blur5':''}>{clean(a.t)}</span> <span style={{color:'var(--p)'}}>۝{n.toLocaleString('ar-EG')}</span>{(bm.q==S.n+':'+n||bm.t==S.n+':'+n)&&<Ico d={I.mark} s={18} c="var(--p)"/>} </span>;
+  {S.n!=1&&S.n!=9&&S.a[0].p==S.a[(pos.a||1)-1]?.p&&<div className="text-center my-4 py-1 border-y" style={{borderColor:'var(--full)'}}><div className="flex justify-center"><Lotus s={34}/></div><p className="ar">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p></div>}
+  <div key={S.n+'-'+S.a[(pos.a||1)-1]?.p} className={'turn '+(mode=='Libro'?'ar text-justify':'space-y-6')} dir="rtl">{S.a.map((a,i)=>{if(a.p!=S.a[(pos.a||1)-1]?.p)return null;const n=i+1,on=menu==n||(play?.s==S.n&&play.a==n)||hl==S.n+':'+n;
+   const span=<span id={'a'+n} onClick={()=>{setHl(null);if(mode=='Ocultar')return setShown({...shown,[n]:!shown[n]});setMenu(n);setPos({s:S.n,a:n})}} className={`cursor-pointer ${on?'on':''}`}><span className={mode=='Ocultar'&&!shown[n]?'blur5':''}>{clean(a.t)}</span> <span style={{color:'var(--p)'}}>۝{n.toLocaleString('ar-EG')}</span>{(bm.q==S.n+':'+n||bm.t==S.n+':'+n)&&<Ico d={I.mark} s={18} c="var(--p)"/>} </span>;
    return mode=='Libro'?<React.Fragment key={n}>{span}{on&&<><button className="main !p-1 text-sm" onClick={()=>setMenu(n)} aria-label="Opciones"><Ico d={I.head} s={20}/></button><button aria-label="Favorita" className="px-1" onClick={()=>star(n)}><Ico d={I.star} s={20} c={favA.includes(S.n+':'+n)?'var(--full)':'var(--p)'}/></button></>}</React.Fragment>
     :<div key={n} className="ar text-3xl text-center">{span}<button className="text-base" onClick={()=>setMenu(n)} aria-label="Opciones"><Ico d={I.head} s={20}/></button><button aria-label="Favorita" className="px-1" onClick={()=>star(n)}><Ico d={I.star} s={20} c={favA.includes(S.n+':'+n)?'var(--full)':'var(--p)'}/></button>{mode=='Tafsir'&&<p dir="ltr" className="card mt-6 p-3 text-sm text-left leading-relaxed" style={{fontFamily:'sans-serif',fontSize:'var(--ts)'}}>{taf?taf.a[i]?.replace(/<[^>]+>/g,''):'Cargando…'} <small className="opacity-60 block">{taf?.src}</small></p>}</div>})}</div>
   {others(false)}
@@ -394,15 +418,16 @@ function App(){
  {queue&&play?.item&&P.current&&<Sheet title={'En cola · '+P.current.name} close={()=>setQueue(false)}><div className="flex gap-2 text-sm"><button className={(P.current.loop?'main':'btn')+' flex-1'} aria-pressed={P.current.loop} onClick={toggleLoop}>Repetir lista en bucle</button><button className={(P.current.shuffle?'main':'btn')+' flex-1'} aria-pressed={P.current.shuffle} onClick={toggleShuffle}>Aleatorio</button></div>
   {[...new Set(P.current.q.map(c=>c.item))].map((x,k)=><button key={k} className={'w-full text-left '+(x===play.item?'main':'btn')} onClick={()=>step(P.current.q.findIndex(c=>c.item===x))}>{k+1}. {Q[x.s-1].name}{rango(x)} · {nm(x.r)}{x===play.item&&' · sonando'}</button>)}</Sheet>}
  {sheet?.type=='admin'&&<Admin days={N.days} ext={N.ext} close={()=>setSheet(null)}/>}
- {sheet?.type=='bm'&&<Sheet title="Mis marcapáginas" close={()=>setSheet(null)}>{[['q','Ir a mi lectura de Corán','Libro'],['t','Ir a mi lectura de Tafsir','Tafsir']].map(([k,l,m])=><button key={k} className="btn w-full text-left" disabled={!bm[k]} onClick={()=>{const[s,a]=bm[k].split(':');setMode(m);setPos({s:+s,a:+a});setSheet(null)}}>{l}<br/><small>{bm[k]?Q[bm[k].split(':')[0]-1].name+' '+bm[k]:'Aún sin marcapáginas'}</small></button>)}</Sheet>}
+ {sheet?.type=='bm'&&<Sheet title="Mis marcapáginas" close={()=>setSheet(null)}>{[['q','Ir a mi lectura de Corán','Libro'],['t','Ir a mi lectura de Tafsir','Tafsir']].map(([k,l,m])=><button key={k} className="btn w-full text-left" disabled={!bm[k]} onClick={()=>{const[s,a]=bm[k].split(':');setMode(m);setPos({s:+s,a:+a});setHl(bm[k]);setSheet(null)}}>{l}<br/><small>{bm[k]?Q[bm[k].split(':')[0]-1].name+' '+bm[k]:'Aún sin marcapáginas'}</small></button>)}</Sheet>}
+ {voice&&<div className="fixed left-3 right-3 z-30 card p-3 flex items-center gap-2 max-w-xl mx-auto text-sm shadow-xl" style={{bottom:full?12:110}}><Ico d={I.mic} c="var(--p)"/><span className="flex-1">{voice.follow?`Siguiendo tu recitación · ${flat(Q)[voice.i]?.k||'fin'}`:'Escuchando… di al menos 3 palabras seguidas'}</span>{voice.follow&&<button className="btn" onClick={skipVoice}>Siguiente</button>}<button className="main !py-2" onClick={stopVoice}>Detener</button></div>}
  {N.modals}
  {menu&&<Sheet title={`${S.n}:${menu} ${S.name}`} close={()=>setMenu(null)}>
-  {[['play','Escucha',()=>{setCfg({...cfg,from:menu,to:Math.min(menu+4,S.a.length)});setSheet({type:'listen'})}],['book','Tafsir (explicación)',()=>setSheet({type:'taf',a:menu})],['mark','Marcapáginas de Corán',()=>{setBm({...bm,q:S.n+':'+menu});N.mark(S.n,menu,'Corán')}],['mark','Marcapáginas de Tafsir',()=>{setBm({...bm,t:S.n+':'+menu});N.mark(S.n,menu,'Tafsir')}],['star',favA.includes(S.n+':'+menu)?'Quitar de favoritas':'Añadir a favoritas',()=>star(menu)],['pen','Añadir Nota',async()=>{const k=S.n+':'+menu,t=await pide('Tu reflexión sobre '+k,notes[k]||'',true);t&&setNotes(x=>({...x,[k]:t}))}],['copy','Copiar',()=>share(txt(menu))],['send','Compartir',()=>setSheet({type:'share',a:menu})]].map(([i,l,f])=><button key={l} className="btn w-full text-left flex gap-3 items-center" onClick={()=>{setMenu(null);f()}}><Ico d={I[i]} s={20} c="var(--p)"/>{l}</button>)}</Sheet>}
+  {[['play','Escucha',()=>{setCfg({...cfg,s1:S.n,a1:menu,s2:S.n,a2:Math.min(menu+4,S.a.length)});setSheet({type:'listen'})}],['book','Tafsir (explicación)',()=>setSheet({type:'taf',a:menu})],['mark','Marcapáginas de Corán',()=>{setBm({...bm,q:S.n+':'+menu});N.mark(S.n,menu,'Corán')}],['mark','Marcapáginas de Tafsir',()=>{setBm({...bm,t:S.n+':'+menu});N.mark(S.n,menu,'Tafsir')}],['star',favA.includes(S.n+':'+menu)?'Quitar de favoritas':'Añadir a favoritas',()=>star(menu)],['pen','Añadir Nota',async()=>{const k=S.n+':'+menu,t=await pide('Tu reflexión sobre '+k,notes[k]||'',true);t&&setNotes(x=>({...x,[k]:t}))}],['mic','Seguir mi recitación por voz',()=>listen(true,S.n,menu)],['copy','Copiar',()=>share(txt(menu))],['send','Compartir',()=>setSheet({type:'share',a:menu})]].map(([i,l,f])=><button key={l} className="btn w-full text-left flex gap-3 items-center" onClick={()=>{setMenu(null);f()}}><Ico d={I[i]} s={20} c="var(--p)"/>{l}</button>)}</Sheet>}
  {sheet?.type=='share'&&<Sheet title="¿Qué quieres compartir?" close={()=>setSheet(null)}><button className="btn w-full" onClick={()=>{share(txt(sheet.a),true);setSheet(null)}}>Solo Corán (árabe)</button><button className="btn w-full" disabled={!taf} onClick={()=>{share(`${txt(sheet.a)}\n\n${taf.src}: ${(taf.a[sheet.a-1]||'').replace(/<[^>]+>/g,'')}`,true);setSheet(null)}}>Corán + Tafsir {taf?.src||'(cargando…)'}</button></Sheet>}
  {sheet?.type=='listen'&&<Sheet title="Escucha" close={()=>setSheet(null)}><button className="btn w-full" onClick={()=>setSheet({type:'rec'})}><Ico d={I.mic} s={18}/> {nm(rec)}</button>
-  <div className="grid grid-cols-2 gap-2">{num('from','Desde aleya')}{num('to','Hasta aleya')}{num('x','Repetir cada aleya (veces)')}{num('y','Repetir bloque cada (X) aleyas')}{num('z','Veces que se repite el bloque')}<label className="text-sm"><input type="checkbox" checked={cfg.acc} onChange={e=>setCfg({...cfg,acc:e.target.checked})}/> Repasar desde el inicio</label></div>
+  <RangePick Q={Q} v={cfg.s1?cfg:{s1:pos.s,a1:1,s2:pos.s,a2:S.a.length}} set={setCfg}/>{!RECS.some(r=>has(r,needOf(cfg)))&&<p className="text-sm">Ningún recitador tiene tiempos para todo este tramo.</p>}<div className="grid grid-cols-2 gap-2">{num('x','Repetir cada aleya (veces)')}{num('y','Repetir bloque cada (X) aleyas')}{num('z','Veces que se repite el bloque')}<label className="text-sm"><input type="checkbox" checked={cfg.acc} onChange={e=>setCfg({...cfg,acc:e.target.checked})}/> Repasar desde el inicio</label></div>
   <button className="main w-full" onClick={playRange}>Reproducir</button><button className="btn w-full" onClick={download}>Descargar surah sin conexión</button><p className="text-sm text-center">{dl}</p></Sheet>}
- {sheet?.type=='rec'&&<Reciters close={()=>setSheet({type:'listen'})} pick={r=>{setRec(r);setDl('');setSheet({type:'listen'})}}/>}
+ {sheet?.type=='rec'&&<Reciters need={needOf(cfg)} close={()=>setSheet({type:'listen'})} pick={r=>{setRec(r);setDl('');setSheet({type:'listen'})}}/>}
  {sheet?.type=='taf'&&<Sheet title={`Tafsir ${S.n}:${sheet.a}`} close={()=>setSheet(null)}><p style={{fontSize:'var(--ts)'}}>{taf?taf.a[sheet.a-1]?.replace(/<[^>]+>/g,''):'No disponible todavía'}</p><small>{taf?.src}</small></Sheet>}
  {sheet?.type=='video'&&<Sheet title="Tafsir en Vídeo · Isa García" close={()=>setSheet(null)}><Videos/></Sheet>}
  {sheet?.type=='lists'&&<Lists lists={lists} setLists={setLists} Q={Q} open={sheet.open} setSheet={setSheet} play={playList}/>}
