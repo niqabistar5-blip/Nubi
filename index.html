@@ -29,7 +29,9 @@ input,select{border:1px solid var(--s);border-radius:12px;padding:8px;background
 const {useState,useEffect,useRef}=React;
 /* PEGA AQUÍ TUS CLAVES DE FIREBASE (consola > Configuración del proyecto):
    {apiKey:"...",authDomain:"xxx.firebaseapp.com",projectId:"xxx",appId:"..."} */
-const FIREBASE_CONFIG=null;
+const FIREBASE_CONFIG={apiKey:"AIzaSyC48SUkxu4gS7_I7myKxiDgk0VqbeW-_b4",authDomain:"nubi-2bfb6.firebaseapp.com",projectId:"nubi-2bfb6",storageBucket:"nubi-2bfb6.firebasestorage.app",messagingSenderId:"5642938184",appId:"1:5642938184:web:45cf121609d2b48b36357d",measurementId:"G-LQ0WSBWJE1"};
+try{firebase.initializeApp(FIREBASE_CONFIG)}catch(e){}
+const sha=async t=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t))),b=>b.toString(16).padStart(2,'0')).join('');
 const GITHUB_AUDIO_BASE_URL='https://github.com/niqabistar5-blip/Nubi/releases/download';
 const WEB=/^https?:$/.test(window.location.protocol);
 const audioURL=k=>{const u=GITHUB_AUDIO_BASE_URL.replace(/\/+$/,'')+'/'+k+'.mp3';try{return new URL(u).href}catch(e){return u}};
@@ -90,8 +92,9 @@ function Videos(){
   {items.length?<select className="w-full" value={i} onChange={e=>{setI(+e.target.value);pl.current.playVideoAt(+e.target.value)}}>{items.map((t,x)=><option key={x} value={x}>{t}</option>)}</select>:<p className="text-sm">Cargando los nombres de los vídeos…</p>}</>}
 
 function Lists({lists,setLists,Q,open,setSheet,play}){
- const[menu,setMenu]=useState(null),[from,setFrom]=useState(0),[aya,setAya]=useState(1),[shuffle,setShuffle]=useState(false),[loop,setLoop]=useState(false);
- const l=lists[open],go=i=>{setMenu(null);setFrom(0);setAya(1);setSheet({type:'lists',open:i})},up=items=>{setMenu(null);setFrom(0);setLists(lists.map((x,k)=>k==open?{...x,items}:x))};
+ const[menu,setMenu]=useState(null),[from,setFrom]=useState(0),[aya,setAya]=useState(1),[shuffle,setShuffle]=useState(false),[loop,setLoop]=useState(false),[draft,setDraft]=useState({});
+ const items=(lists[open]?.items||[]).map((x,k)=>draft[k]||x),keep=()=>{setLists(lists.map((y,z)=>z==open?{...y,items}:y));setDraft({})};
+ const l=lists[open]&&{...lists[open],items},go=i=>{setDraft({});setMenu(null);setFrom(0);setAya(1);setSheet({type:'lists',open:i})},up=items=>{setDraft({});setMenu(null);setFrom(0);setLists(lists.map((x,k)=>k==open?{...x,items}:x))};
  const dots=k=><button className="px-3 text-xl" aria-label="Opciones" onClick={()=>setMenu(menu===k?null:k)}>⋮</button>;
  if(!l)return <Sheet title="Mis Listas" close={()=>setSheet(null)}>{lists.map((x,i)=><div key={x.id} className="card p-3 space-y-2"><div className="flex"><b className="flex-1">{x.name} <small className="opacity-60">({x.items.length} surahs)</small></b>{dots(i)}</div>
    {menu===i&&<div className="flex gap-2"><button className="btn flex-1" onClick={async()=>{setMenu(null);const n=await pide('Editar nombre de la lista',x.name);n&&setLists(lists.map(y=>y.id==x.id?{...y,name:n}:y))}}>Editar nombre</button><button className="btn flex-1" onClick={async()=>{setMenu(null);if(await confirma(`¿Eliminar "${x.name}"?`))setLists(lists.filter(y=>y.id!=x.id))}}>Eliminar</button></div>}
@@ -100,12 +103,12 @@ function Lists({lists,setLists,Q,open,setSheet,play}){
  const it=l.items[from]||l.items[0],max=it?Q[it.s-1].a.length:1;
  const toggle=(on,set,label)=><button className={on?'main flex-1':'btn flex-1'} aria-pressed={on} onClick={()=>set(!on)}>{label}</button>;
  return <Sheet title={l.name} close={()=>go()}>
-  {l.items.map((x,k)=><div key={k}><div className="flex items-center text-sm"><span className="flex-1">{k+1}. {Q[x.s-1].name}{rango(x)} · {nm(x.r)}</span>{dots(k)}</div>{(!x.s2||x.s2==x.s)&&TIEMPOS[x.r]?.[x.s]&&<div className="grid grid-cols-2 gap-2">{['from','to'].map(f=><label key={f} className="text-xs">{f=='from'?'Desde la aleya':'Hasta la aleya'}<select className="w-full" value={x[f]||(f=='from'?1:Q[x.s-1].a.length)} onChange={e=>{const n={...x,s2:x.s,from:x.from||1,to:x.to||Q[x.s-1].a.length,[f]:+e.target.value};if(n.to<n.from)n[f=='from'?'to':'from']=n[f];setAya(1);setLists(lists.map((y,z)=>z==open?{...y,items:y.items.map((w,m)=>m==k?n:w)}:y))}}>{Q[x.s-1].a.map((_,i)=><option key={i} value={i+1}>{i+1}</option>)}</select></label>)}</div>}{menu===k&&<div className="flex gap-2"><button className="btn flex-1" disabled={!k} onClick={()=>{const c=[...l.items];[c[k-1],c[k]]=[c[k],c[k-1]];up(c)}}>Subir</button><button className="btn flex-1" onClick={()=>up(l.items.filter((_,j)=>j!=k))}>Quitar surah</button></div>}</div>)}
+  {l.items.map((x,k)=><div key={k}><div className="flex items-center text-sm"><span className="flex-1">{k+1}. {Q[x.s-1].name}{rango(x)} · {nm(x.r)}</span>{dots(k)}</div>{(!x.s2||x.s2==x.s)&&TIEMPOS[x.r]?.[x.s]&&<div className="grid grid-cols-2 gap-2">{['from','to'].map(f=><AyaPick key={f} Q={Q} s={x.s} label={f=='from'?'Desde la aleya':'Hasta la aleya'} value={x[f]||(f=='from'?1:Q[x.s-1].a.length)} onPick={v=>{const n={...x,s2:x.s,from:x.from||1,to:x.to||Q[x.s-1].a.length,[f]:v};if(n.to<n.from)n[f=='from'?'to':'from']=v;setDraft({...draft,[k]:n});setAya(1)}}/>)}</div>}{menu===k&&<div className="flex gap-2"><button className="btn flex-1" disabled={!k} onClick={()=>{const c=[...l.items];[c[k-1],c[k]]=[c[k],c[k-1]];up(c)}}>Subir</button><button className="btn flex-1" onClick={()=>up(l.items.filter((_,j)=>j!=k))}>Quitar surah</button></div>}</div>)}
   <button className="btn w-full" onClick={()=>setSheet({type:'pickR',i:open})}>＋ Añadir surahs</button>
   {it&&<><label className="block text-sm">Empezar desde la surah<select className="w-full" value={from} onChange={e=>{setFrom(+e.target.value);setAya(1)}}>{l.items.map((x,k)=><option key={k} value={k}>{k+1}. {Q[x.s-1].name}</option>)}</select></label>
    {TIEMPOS[it.r]?.[it.s]&&<label className="block text-sm">Desde la aleya<select className="w-full" value={aya} onChange={e=>setAya(+e.target.value)}>{Array.from({length:(it.s2&&it.s2!=it.s?max:it.to||max)-(it.from||1)+1},(_,i)=><option key={i} value={(it.from||1)+i}>{(it.from||1)+i}</option>)}</select></label>}
    <div className="flex gap-2 text-sm">{toggle(shuffle,setShuffle,'Modo Aleatorio')}{toggle(loop,setLoop,'Repetir en bucle')}</div>
-   <button className="main w-full text-lg" onClick={()=>play(l,{shuffle,loop,first:from||aya>1?it:null,aya:Math.max(1,Math.min(+aya||1,max))})}>▶ Reproducir Lista</button></>}
+   <div className="flex gap-2"><button className="btn flex-1" onClick={()=>{keep();aviso('Cambios guardados')}}>Guardar cambios</button><button className="main flex-1" onClick={()=>{keep();play(l,{shuffle,loop,first:from||aya>1?it:null,aya:Math.max(1,Math.min(+aya||1,max))})}}>▶ Reproducir</button></div></>}
  </Sheet>}
 
 const mult=()=>localStorage.getItem('nubi_ramadan')?70:1;
@@ -120,38 +123,45 @@ function Admin({days,ext,close}){
  const toggle=()=>{const v=!ram;setRam(v);localStorage.setItem('nubi_ramadan',v?'1':'');db&&db.doc('nubi/config').set({ramadan:v},{merge:true}).catch(()=>aviso('Solo se cambió en este dispositivo'))};
  return <Sheet title="Impacto Global de Nubi 🌸" close={close}><p className="text-xs">{db?'Datos de Firebase (activas en 7 días)':'Firebase sin configurar: estos datos son solo de este dispositivo'}</p><div className="grid grid-cols-2 gap-2 text-sm">{[['Páginas leídas',g.pages.toFixed(1)],['Aleyas',g.read],['Hasanat estimadas',g.hasanat.toLocaleString('es')],[gx('Usuarias activas'),g.users]].map(([l,v])=><div key={l} className="btn"><b>{v}</b><br/>{l}</div>)}</div><button className={(ram?'main':'btn')+' w-full'} aria-pressed={ram} onClick={toggle}>Modo Ramadán (x70): {ram?'activado':'desactivado'}</button></Sheet>}
 
+function AyaPick({Q,s,value,min=1,label,onPick}){const[open,setOpen]=useState(false),[q,setQ]=useState('');
+ const list=Q[s-1].a.map((a,i)=>({n:i+1,t:a.t})).filter(x=>x.n>=min&&(!q.trim()||(/^\d+$/.test(q.trim())?String(x.n).startsWith(q.trim()):norm(x.t).includes(norm(q)||'§'))));
+ return <div className="text-xs">{label}<button type="button" className="btn w-full text-left" onClick={()=>{setOpen(!open);setQ('')}}>Aleya {value} ▾</button>
+  {open&&<div className="card p-1"><input autoFocus className="w-full" placeholder="Número o palabra árabe" value={q} onChange={e=>setQ(e.target.value)}/><div className="max-h-40 overflow-auto">{list.map(x=><button type="button" key={x.n} className="block w-full text-left truncate py-1 border-b border-pink-100" onClick={()=>{onPick(x.n);setOpen(false)}}><b>{x.n}</b> <span dir="rtl">{x.t.split(' ').slice(0,4).join(' ')}</span></button>)}{!list.length&&<p>Sin coincidencias</p>}</div></div>}</div>}
+
 function PickS({Q,r,items,add,close}){const any=Object.keys(TIEMPOS[r]||{}).some(k=>+k),only=any?s=>TIEMPOS[r][s.n]:null,first=(only?Q.find(only):Q[0]).n;
  const[v,setV]=useState({s1:first,a1:1,s2:first,a2:Q[first-1].a.length}),[n,setN]=useState(0);
- return <Sheet title="Añadir tramo a la lista" close={close}><RangePick Q={Q} v={v} set={setV} only={only}/>{!any&&<p className="text-xs">Este recitador no tiene tiempos: se añaden las surahs enteras.</p>}
+ return <Sheet title="Añadir tramo a la lista" close={close}><RangePick Q={Q} v={v} set={setV} only={only} search/>{!any&&<p className="text-xs">Este recitador no tiene tiempos: se añaden las surahs enteras.</p>}
   <button className="main w-full" onClick={()=>{if(any&&!has(r,needOf(v)))return aviso('A este recitador le falta alguna surah de ese tramo');add({r,s:v.s1,from:v.a1,s2:v.s2,to:v.a2});setN(n+1)}}>Añadir a la lista</button><p className="text-sm text-center">{n?`Tramos añadidos: ${n}`:''}</p><button className="btn w-full" onClick={close}>Listo</button></Sheet>}
 const rango=x=>!x.from?'':x.s2&&x.s2!=x.s?` (${x.from} → surah ${x.s2}:${x.to})`:` (${x.from}-${x.to})`;
 
 const has=(r,need)=>need.every(s=>TIEMPOS[r]?.[s]);
 const needOf=v=>Array.from({length:Math.max(1,(+v.s2||+v.s1)-v.s1+1)},(_,i)=>+v.s1+i);
-function RangePick({Q,v,set,only}){const len=s=>Q[s-1].a.length,list=only?Q.filter(only):Q;
+function RangePick({Q,v,set,only,search}){const len=s=>Q[s-1].a.length,list=only?Q.filter(only):Q;
  const up=(k,x)=>{const n={...v,[k]:+x};if(k=='s1'){n.a1=1;if(n.s2<=n.s1){n.s2=n.s1;n.a2=len(n.s1)}}if(k=='s2')n.a2=len(n.s2);if(n.s1==n.s2&&n.a2<n.a1)n.a2=n.a1;set(n)};
  const sel=(k,label,opts)=><label className="text-xs flex flex-col">{label}<select value={v[k]} onChange={e=>up(k,e.target.value)}>{opts}</select></label>;
  const su=min=>list.filter(s=>s.n>=min).map(s=><option key={s.n} value={s.n}>{s.n}. {s.name}</option>);
  const ay=(s,min=1)=>Array.from({length:len(s)-min+1},(_,i)=><option key={i} value={min+i}>{min+i}</option>);
- return <div className="grid grid-cols-2 gap-2">{sel('s1','Desde Surah',su(1))}{sel('a1','Aleya',ay(v.s1))}{sel('s2','Hasta Surah',su(v.s1))}{sel('a2','Aleya',ay(v.s2,v.s1==v.s2?v.a1:1))}</div>}
+ return <div className="grid grid-cols-2 gap-2">{sel('s1','Desde Surah',su(1))}{search?<AyaPick Q={Q} s={v.s1} value={v.a1} label="Desde aleya" onPick={x=>up('a1',x)}/>:sel('a1','Aleya',ay(v.s1))}{sel('s2','Hasta Surah',su(v.s1))}{search?<AyaPick Q={Q} s={v.s2} min={v.s1==v.s2?v.a1:1} value={v.a2} label="Hasta aleya" onPick={x=>up('a2',x)}/>:sel('a2','Aleya',ay(v.s2,v.s1==v.s2?v.a1:1))}</div>}
 
 const isH=()=>localStorage.getItem('nubi_genero')=='h';
 const gx=t=>!isH()?t:[['Lectora','Lector'],['Marcadora','Marcador'],['Protectora','Protector'],['Exploradora','Explorador'],['Hafidha','Hafidh'],['Bienvenida','Bienvenido'],['Conectada','Conectado'],['Invitada','Invitado'],['Usuarias activas','Usuarios activos']].reduce((s,[a,b])=>s.split(a).join(b),String(t));
-const Gender=()=><div className="flex gap-2">{[['m','Mujer'],['h','Hombre']].map(([v,l])=><button key={v} type="button" aria-pressed={isH()==(v=='h')} className={(isH()==(v=='h')?'main':'btn')+' flex-1'} onClick={()=>{localStorage.setItem('nubi_genero',v);window.dispatchEvent(new Event('nubi-recs'))}}>{l}</button>)}</div>;
+const Gender=()=><div className="inline-flex card !rounded-full p-0.5 text-xs w-44 mx-auto">{[['m','Mujer'],['h','Hombre']].map(([v,l])=><button key={v} type="button" aria-pressed={isH()==(v=='h')} className={(isH()==(v=='h')?'main !py-1':'py-1')+' flex-1 rounded-full'} onClick={()=>{localStorage.setItem('nubi_genero',v);window.dispatchEvent(new Event('nubi-recs'))}}>{l}</button>)}</div>;
 const sim=(a,b)=>{if(a==b)return true;const n=Math.max(a.length,b.length);if(Math.abs(a.length-b.length)>n*.35)return false;let p=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!=b[j-1]));p=c}return 1-p[b.length]/n>=.65};
 const heard=(sp,aw)=>{let j=0,n=0,end=-1,last=-1;sp.forEach((w,x)=>{for(let h=j;h<Math.min(aw.length,j+4);h++)if(sim(w,aw[h])){j=h+1;n++;end=x+1;last=h;break}});return aw.length&&n>=Math.ceil(aw.length*.65)&&last>=aw.length-(aw.length>3?2:1)?end:-1};
-const saveAudio=async(k,onP)=>{for(const u of [audioURL(k),RAW+'audios/'+k+'.mp3']){try{const r=await fetch(u,{mode:'cors'});if(!r.ok)continue;const total=+r.headers.get('content-length'),parts=[];if(r.body){const rd=r.body.getReader();let got=0;for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;onP&&total&&onP(Math.min(100,100*got/total))}}else parts.push(await r.blob());await idb('audio/'+k,new Blob(parts,{type:'audio/mpeg'}));onP&&onP(100);return}catch(e){}}throw Error('sin descarga')};
+const recited=(sp,aw)=>{const m=aw.length;if(!m||!sp.length)return false;let p=new Array(m+1).fill(0);for(const w of sp){const c=[0];for(let j=1;j<=m;j++)c[j]=sim(w,aw[j-1])?p[j-1]+1:Math.max(p[j],c[j-1]);p=c}
+ if(p[m]>=Math.max(Math.ceil(m*.5),Math.min(2,m)))return true;const t=aw.slice(-Math.min(2,m));return sp.some((_,i)=>t.every((w,k)=>sp[i+k]&&sim(sp[i+k],w)))};
+const saveAudio=async(k,onP)=>{for(const u of ['./audios/'+k+'.mp3',audioURL(k)]){try{const r=await fetch(u,{mode:'cors'});if(!r.ok)continue;const total=+r.headers.get('content-length'),parts=[];if(r.body){const rd=r.body.getReader();let got=0;for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;onP&&total&&onP(Math.min(100,100*got/total))}}else parts.push(await r.blob());await idb('audio/'+k,new Blob(parts,{type:'audio/mpeg'}));onP&&onP(100);return}catch(e){}}throw Error('sin descarga')};
 function Reciters({pick,close,need}){const[q,setQ]=useState(''),[fav,setFav]=useLS('favs2',[]),[folders,setFolders]=useLS('folders',[]),[saving,setSaving]=useState(false);
  const save=async r=>{const name=await pide('Nombre de tu lista'+(folders.length?' (tienes: '+folders.map(x=>x.name).join(', ')+')':''));setSaving(false);if(!name)return;setFolders(folders.some(x=>x.name==name)?folders.map(x=>x.name==name?{...x,recs:[...new Set([...x.recs,r])]}:x):[...folders,{name,recs:[r]}])};
  const row=r=><div key={r} className="flex border-b border-pink-100"><button className="flex-1 text-left py-2" onClick={()=>saving?save(r):pick(r)}>{nm(r)}</button><button className="px-3 text-amber-500 text-xl" aria-label="Favorito" onClick={()=>setFav(fav.includes(r)?fav.filter(x=>x!=r):[...fav,r])}>{fav.includes(r)?'★':'☆'}</button></div>;
  const f=RECS.filter(r=>nm(r).toLowerCase().includes(q.toLowerCase())&&(!need||has(r,need)));
- const type=v=>{const solo=v==='nursolo05';if(!solo&&v!=='nurqalbi05')return setQ(v);localStorage.setItem(solo?'nubi_solo':'nubi_unlocked','1');syncRecs();setQ('');aviso('Recitadores desbloqueados')};
+ const type=v=>{setQ(v);if(!v)return;sha(v).then(x=>{const solo=x=='df896031b435f29a248a55c42fff00103e85cb50a459c4ae5eff413b26884e4b';if(!solo&&x!='4d307572aef741ff5b78698076c7d4265c0bf20d297147b1235d7d60c47a4dd3')return;localStorage.setItem(solo?'nubi_solo':'nubi_unlocked','1');syncRecs();setQ('');aviso('Recitadores desbloqueados')}).catch(()=>{})};
  return <Sheet title="Seleccionar recitador" close={close}><input className="w-full" placeholder="Buscar recitador..." value={q} onChange={e=>type(e.target.value)}/>
   <button className={(saving?'main':'btn')+' w-full'} onClick={()=>setSaving(!saving)}>{saving?'Toca el recitador que quieres guardar':'Guardar recitador en lista'}</button>
   {folders.map(d=><div key={d.name}><div className="flex justify-between font-bold"><span>{d.name}</span><button aria-label="Eliminar lista" onClick={async()=>{if(await confirma(`¿Eliminar "${d.name}"?`))setFolders(folders.filter(x=>x!==d))}}>⋮</button></div>{d.recs.filter(r=>f.includes(r)).map(row)}</div>)}
   <b>Favoritos</b>{f.filter(r=>fav.includes(r)).map(row)}<b>Todos los recitadores</b>{f.filter(r=>!fav.includes(r)).map(row)}</Sheet>}
 
-function Welcome({enter}){const google=async()=>{if(!FIREBASE_CONFIG)return aviso('Próximamente disponible al activar sincronización en la nube. Tu progreso está guardado de forma segura en este dispositivo');try{if(!firebase.apps.length)firebase.initializeApp(FIREBASE_CONFIG);const r=await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());enter({name:r.user.displayName,uid:r.user.uid})}catch(e){aviso('No se pudo entrar con Google: '+e.message)}};
+function Welcome({enter}){const google=()=>signIn(enter);
  return <div className="min-h-screen flex flex-col items-center justify-center gap-5 p-8 text-center"><Lotus s={150}/><h1 className="text-5xl" style={{fontFamily:'Amiri'}}>Nubi نُوبِي</h1><p className="text-xl font-bold">{gx('Bienvenida')}</p><div className="w-full max-w-xs"><Gender/></div><p>Tu rincón tranquilo para leer y memorizar el Corán, aleya a aleya.</p><button className="main w-full max-w-xs" onClick={google}>Continuar con Google</button><button className="btn w-full max-w-xs" onClick={()=>enter({name:'Invitada'})}>{gx('Entrar como Invitada')}</button></div>}
 
 const day=(n=0)=>{const d=new Date(Date.now()-n*864e5);return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)};
@@ -159,7 +169,9 @@ const THEMES={'Nubi':['#fdf2f8','#fff','#4a1470','#7e22a8','#e7c6f5','#c98be3','
 const applyTheme=(t,fs,ff,ts=14)=>{document.documentElement.style.setProperty('--ts',ts+'px');const r=document.documentElement.style;['bg','c','d','p','s','full','half','h1','h2'].forEach((k,i)=>r.setProperty('--'+k,(THEMES[t]||THEMES.Nubi)[i]));r.setProperty('--fs',fs+'px');r.setProperty('--ff',`'${ff}'`)};
 let FL,PL;const flat=Q=>{if(!FL){PL={};FL=Q.flatMap(s=>s.a.map((a,i)=>{const l=(a.t.match(/[\u0621-\u064A\u0671]/g)||[]).length;PL[a.p]=(PL[a.p]||0)+l;return{s:s.n,a:i+1,j:a.j,p:a.p,l,k:s.n+':'+(i+1)}}))}return FL};
 const pagesOf=r=>r.reduce((t,x)=>t+x.l/PL[x.p],0);
-const signIn=async set=>{if(!FIREBASE_CONFIG)return aviso('Próximamente disponible al activar sincronización en la nube. Tu progreso está guardado de forma segura en este dispositivo');try{if(!firebase.apps.length)firebase.initializeApp(FIREBASE_CONFIG);const r=await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());set({name:r.user.displayName,uid:r.user.uid})}catch(e){aviso('No se pudo entrar con Google: '+e.message)}};
+const profile=u=>({name:u.displayName||'',uid:u.uid,photo:u.photoURL||''});
+const signIn=async set=>{if(!window.firebase?.auth)return aviso('No se pudo cargar Google. Comprueba tu conexión.');const pr=new firebase.auth.GoogleAuthProvider();
+ try{set(profile((await firebase.auth().signInWithPopup(pr)).user))}catch(e){if(['auth/popup-blocked','auth/operation-not-supported-in-this-environment'].includes(e.code))return firebase.auth().signInWithRedirect(pr);if(e.code!='auth/popup-closed-by-user')aviso(e.code=='auth/unauthorized-domain'?'Añade este dominio en Firebase: Authentication > Settings > Authorized domains':'No se pudo entrar con Google: '+e.message)}};
 const store=async(mode,fn)=>{const db=await DB;return new Promise((ok,no)=>{const q=fn(db.transaction('kv',mode).objectStore('kv'));q.onsuccess=()=>ok(q.result);q.onerror=no})};
 
 function totals(days,ext,n){const from=n?day(n-1):'';const t={secs:0,review:0,pages:0,mem:0,hasanat:0,q:0,rev:0,ay:0,read:0,marks:0};
@@ -253,7 +265,10 @@ function Ajustes({Q,user,setUser,look,setLook,stop}){
  const exp=()=>{const data={};Object.keys(localStorage).filter(k=>k.startsWith('nubi_')&&k!='nubi_user').forEach(k=>data[k]=localStorage.getItem(k));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'nubi',data})],{type:'application/json'}));a.download=`nubi-respaldo-${day()}.json`;a.click()};
  const imp=async e=>{try{const j=JSON.parse(await e.target.files[0].text());if(j.app!='nubi')throw 0;if(!await confirma('Se reemplazará tu progreso actual. ¿Continuar?'))return;Object.entries(j.data).forEach(([k,v])=>k.startsWith('nubi_')&&k!='nubi_user'&&localStorage.setItem(k,v));location.reload()}catch{setMsg('Archivo de respaldo no válido')}};
  return <main className="p-3 space-y-3"><h2 className="text-2xl font-bold">Ajustes</h2>{msg&&<p className="card p-2 text-sm">{msg}</p>}
-  <Box t="Perfil y Cuenta"><p>{user.uid?gx('Conectada con Google: ')+user.name:gx('Modo Invitada')}</p><Gender/>{!user.uid&&<button className="main w-full" onClick={()=>signIn(setUser)}>Vincular con Google</button>}<button className="btn w-full" onClick={()=>{stop();window.firebase?.apps.length&&firebase.auth().signOut();setUser(null)}}>Cerrar sesión</button></Box>
+  <Box t="Perfil y Cuenta" open><div className="flex flex-col items-center gap-2 text-center rounded-2xl p-4" style={{background:'linear-gradient(160deg,var(--h1),var(--h2))'}}>
+   {user.photo?<img src={user.photo} alt="" referrerPolicy="no-referrer" className="w-20 h-20 rounded-full border-4 border-white shadow"/>:<div className="w-20 h-20 rounded-full card flex items-center justify-center text-3xl shadow" style={{fontFamily:'Amiri'}}>{(user.name||'N')[0].toUpperCase()}</div>}
+   {user.uid?<b className="text-xl">{user.name}</b>:<input className="text-center font-bold" aria-label="Tu nombre" placeholder="Tu nombre" value={user.name=='Invitada'?'':user.name} onChange={e=>setUser({...user,name:e.target.value})}/>}
+   <small>{user.uid?gx('Conectada con Google'):gx('Modo Invitada')}</small><Gender/>{!user.uid&&<button className="main w-full" onClick={()=>signIn(setUser)}>Vincular con Google</button>}<button className="text-sm underline" onClick={()=>{stop();window.firebase?.apps.length&&firebase.auth().signOut();setUser(null)}}>Cerrar sesión</button></div></Box>
   <Box t="Temas de color"><div className="grid grid-cols-5 gap-2 text-[10px]">{Object.entries(THEMES).map(([k,c])=><button key={k} onClick={()=>setLook({...look,t:k})}><span className="block w-10 h-10 rounded-full mx-auto text-white leading-10" style={{background:c[3],border:'2px solid '+c[6]}}>{look.t==k&&'✓'}</span>{k}</button>)}</div></Box>
   <Box t="Tamaño de letra"><label className="block text-sm"><input type="checkbox" defaultChecked={!!localStorage.getItem('nubi_signos')} onChange={e=>{localStorage.setItem('nubi_signos',e.target.checked?'1':'');setLook({...look})}}/> Mostrar todos los signos del Mushaf Uthmani</label><label className="block text-sm">Texto árabe</label><input className="w-full" type="range" min="20" max="54" value={look.fs} onChange={e=>setLook({...look,fs:+e.target.value})}/><select className="w-full" value={look.ff} onChange={e=>setLook({...look,ff:e.target.value})}><option>Amiri Quran</option><option>Scheherazade New</option></select><label className="block text-sm">Tafsir en español<input className="w-full" type="range" min="12" max="28" value={look.ts||14} onChange={e=>setLook({...look,ts:+e.target.value})}/></label><p style={{fontSize:'var(--ts)'}}>Así se verá la explicación del tafsir.</p><p className="ar text-center">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p></Box>
   <Box t="Audios y Recitadores Offline"><select className="w-full" value={r} onChange={e=>setR(e.target.value)}>{RECS.map(x=><option key={x} value={x}>{nm(x)}</option>)}</select>
@@ -317,7 +332,7 @@ function App(){
  useEffect(()=>{if(hl||play)setTimeout(()=>document.getElementById('a'+pos.a)?.scrollIntoView({block:'center',behavior:'smooth'}),150)},[taf,tab,mode]);
  const[bm,setBm]=useLS('bm',{q:mark||undefined});
  useEffect(()=>{window.nubiPlaying=!!play},[play]);
- useEffect(()=>{cloudStart()},[]);
+ useEffect(()=>{cloudStart();if(!window.firebase?.auth)return;return firebase.auth().onAuthStateChanged(u=>{if(!u)return;setUser(profile(u));const d=cloud();d&&d.doc('users/'+u.uid).set({name:u.displayName||'',d:day()},{merge:true}).catch(()=>{})})},[]);
  useEffect(()=>{if(!RECS.includes(rec))setRec(RECS[0]||'')});
  const[queue,setQueue]=useState(false),nav=useRef({});
  nav.current={queue,menu,sheet,immersive,tab,play};
@@ -348,7 +363,7 @@ function App(){
   if(P.current!==p||p.i!=i)return;
   const t=TIEMPOS[it.r]?.[it.s]?.aleyas.find(x=>x.aleya==it.a);
   const go=()=>{const from=t&&!(it.a==1&&(i==0||p.q[i-1].s!=it.s||p.q[i-1].item!==it.item))?t.start:0;if(A.paused||Math.abs(A.currentTime-from)>.6)A.currentTime=from;p.end=t?t.end:null;A.play().then(()=>p.busy=false).catch(()=>setPaused(true))};
-  if(p.k!=k){p.k=k;A.src=urls.current[k];A.onloadedmetadata=go;A.onerror=()=>{aviso('Audio no disponible: '+nm(it.r)+', surah '+it.s);stop()}}else go()};
+  if(p.k!=k){p.k=k;A.src=urls.current[k];A.onloadedmetadata=go;A.onerror=()=>{if(!A.src.includes('/audios/'+k)){A.src='./audios/'+k+'.mp3';return}aviso('Audio no disponible: '+nm(it.r)+', surah '+it.s);stop()}}else go()};
  useEffect(()=>{const A=au.current;const next=()=>{const p=P.current;if(!p||p.busy)return;const it=p.q[p.i];setShown(s=>({...s,[it.a]:true}));step(p.i+1)};
   const chk=()=>{const p=P.current;if(p&&!p.busy&&p.end&&A.currentTime>=p.end)next()};
   A.ontimeupdate=chk;A.onended=next;const t=setInterval(chk,60);return()=>clearInterval(t)});
@@ -379,20 +394,22 @@ function App(){
  useEffect(()=>{if(tab!='leer')stopVoice()},[tab]);useEffect(()=>()=>vr.current?.r.abort(),[]);
  const listen=(follow,s,a)=>{const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R)return aviso('Tu navegador no permite reconocimiento de voz. Prueba Chrome.');
   stop();stopVoice();const F=flat(Q),words=t=>t.split(/\s+/).map(norm).filter(Boolean),W=F.map(c=>words(Q[c.s-1].a[c.a-1].t));
-  const r=new R(),v={r,follow,used:0,prev:[],all:[],i:at(s,a)};vr.current=v;r.lang='ar-SA';r.continuous=true;r.interimResults=true;
+  const v={follow,used:0,prev:[],all:[],i:at(s,a)};vr.current=v;
   const go=i=>{const c=F[i];setVoice({follow,i});if(c){setPos({s:c.s,a:c.a});setHl(c.s+':'+c.a)}};
   const found=i=>{N.add({q:1});stopVoice();setPos({s:F[i].s,a:F[i].a});setHl(F[i].s+':'+F[i].a)};
   const search=all=>{const tail=all.slice(-16),long=new Set(),short=new Set();
    for(let i=0;i<F.length;i++)for(let t=0;t<tail.length;t++){if(W[i][0]!==tail[t])continue;let n=0,x=i,y=0;while(F[x]&&F[x].s==F[i].s&&t+n<tail.length&&sim(tail[t+n],W[x][y])){n++;if(++y>=W[x].length){x++;y=0}}
      if(n>=10)long.add(i);else if(W[i].length>=3&&n>=W[i].length&&Q[F[i].s-1].a.length<=20)short.add(i)}
    const hits=[...(long.size?long:short)];if(hits.length==1)found(hits[0])};
-  r.onresult=e=>{if(vr.current!==v)return;const all=v.all=v.prev.concat(words(Array.from(e.results,x=>x[0].transcript).join(' ')));v.used=Math.min(v.used,all.length);
+  const result=e=>{if(vr.current!==v)return;const all=v.all=v.prev.concat(words(Array.from(e.results,x=>x[0].transcript).join(' ')));v.used=Math.min(v.used,all.length);
    if(!follow)return search(all);
-   while(W[v.i]){const sp=all.slice(v.used);let end=heard(sp,W[v.i]),skip=0;if(end<0&&W[v.i+1]?.length>=3){end=heard(sp,W[v.i+1]);skip=1}
-    if(end<0)break;for(let k=0;k<=skip;k++){const c=F[v.i];setShown(x=>({...x,[c.a]:true}));v.i++}v.used+=end;go(v.i)}};
-  r.onerror=e=>{if(['not-allowed','service-not-allowed','audio-capture'].includes(e.error)){stopVoice();aviso('No pude usar el micrófono. Revisa el permiso.')}};
-  r.onend=()=>{if(vr.current!==v)return;v.prev=v.all.slice(v.used).slice(-30);v.used=0;setTimeout(()=>{if(vr.current===v)try{r.start()}catch(e){}},1200)};
-  try{r.start()}catch(e){}follow?go(v.i):setVoice({follow})};
+   while(W[v.i]){const buf=all.slice(v.used).slice(-300);let ok=recited(buf,W[v.i]),skip=0;if(!ok&&W[v.i+1]?.length>=3&&recited(buf,W[v.i+1])){ok=true;skip=1}
+    if(!ok)break;for(let k=0;k<=skip;k++){const c=F[v.i];setShown(x=>({...x,[c.a]:true}));v.i++}v.used=all.length;v.prev=[];go(v.i)}};
+  const boot=()=>{if(vr.current!==v)return;const r=new R();v.r=r;r.lang='ar-SA';r.continuous=true;r.interimResults=true;r.onresult=result;
+   r.onerror=e=>{if(['not-allowed','service-not-allowed','audio-capture'].includes(e.error)){stopVoice();aviso('No pude usar el micrófono. Revisa el permiso.')}};
+   r.onend=()=>{if(vr.current!==v||v.r!==r)return;v.prev=v.all.slice(v.used).slice(-300);v.all=v.prev;v.used=0;setTimeout(boot,500)};
+   try{r.start()}catch(e){setTimeout(boot,1000)}};
+  boot();follow?go(v.i):setVoice({follow})};
  const mic=()=>voice?stopVoice():listen(mode=='Ocultar',pos.s,pos.a||1);
  const share=async(t,doShare)=>{if(doShare&&navigator.share)return navigator.share({text:t}).catch(()=>{});await navigator.clipboard.writeText(t);setDl('Copiado ✓')};
 
@@ -406,7 +423,7 @@ function App(){
 
  return <div className="max-w-xl mx-auto pb-44">
  {!full?<header className="sticky top-0 z-20 p-3 space-y-2 rounded-b-3xl" style={{background:'linear-gradient(160deg,var(--h1),var(--h2))',paddingTop:'calc(12px + env(safe-area-inset-top))'}}>
-  {tab=='leer'&&<div className="flex gap-2 items-center"><form className="relative flex-1" onSubmit={e=>{e.preventDefault();jump(hits[0])}}><input className="w-full !rounded-full" placeholder="Buscar Surah o Aleya..." value={search} onChange={e=>{if(e.target.value==='nubiadmin05'){setSearch('');setSheet({type:'admin'})}else setSearch(e.target.value)}}/>
+  {tab=='leer'&&<div className="flex gap-2 items-center"><form className="relative flex-1" onSubmit={e=>{e.preventDefault();jump(hits[0])}}><input className="w-full !rounded-full" placeholder="Buscar Surah o Aleya..." value={search} onChange={e=>{const v=e.target.value;setSearch(v);sha(v).then(x=>{if(x=='e4f37b0c75202aef05ab8d6734ea71492a15d3540e66e0eb18c5fee51f63387c'){setSearch('');setSheet({type:'admin'})}}).catch(()=>{})}}/>
    {search&&<div className="card absolute left-0 right-0 top-full mt-1 z-30 max-h-72 overflow-auto shadow-xl">{hits.length?hits.map(h=><button type="button" key={h.label} className="block w-full text-left px-4 py-2 border-b border-pink-100" onClick={()=>jump(h)}>{h.label}</button>):<p className="px-4 py-2 text-sm">Sin coincidencias</p>}</div>}</form><button onClick={mic} aria-label="Buscar por voz" className="bg-white/80 rounded-full w-8 h-8 shrink-0"><Ico d={I.mic} s={20} c="#6B21A8"/></button></div>}
   <div className="flex items-center gap-1"><Lotus s={30}/><b className="text-2xl whitespace-nowrap flex-1" style={{fontFamily:'Amiri',backgroundImage:'linear-gradient(90deg,var(--p),var(--full))',WebkitBackgroundClip:'text',color:'transparent'}}>Nubi نُوبِي</b>
    {tab=='leer'&&<><div className="flex rounded-full p-0.5 text-xs">{['Libro','Tafsir','Ocultar'].map(m=><button key={m} onClick={()=>{setMode(m);setShown({})}} className={'px-2 py-1 rounded-full '+(mode==m?'card font-bold shadow':'')}>{m}</button>)}</div>
@@ -457,5 +474,5 @@ function App(){
  </div>}
 //BOOT
 ReactDOM.createRoot(document.getElementById('root')).render(<><App /><Dialog /></>);
-if(window.location.protocol!='data:')fetch(RAW+'tiempos_maestro.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!useTimes(j))return;try{localStorage.setItem('nubi_tiempos',JSON.stringify(j))}catch(e){}syncRecs();window.dispatchEvent(new Event('nubi-recs'))}).catch(()=>{});
+if(window.location.protocol!='data:')fetch('./tiempos_maestro.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!useTimes(j))return;try{localStorage.setItem('nubi_tiempos',JSON.stringify(j))}catch(e){}syncRecs();window.dispatchEvent(new Event('nubi-recs'))}).catch(()=>{});
 </script></body></html>
