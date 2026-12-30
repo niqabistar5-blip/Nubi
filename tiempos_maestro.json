@@ -49586,5 +49586,6219 @@
         "inicio": 20.8
       }
     ]
+  },
+  "Salim_Bahanan": {
+    "001": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      }
+    ],
+    "002": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 23.36
+      },
+      {
+        "aleya": 3,
+        "inicio": 29.9
+      },
+      {
+        "aleya": 4,
+        "inicio": 50.02
+      },
+      {
+        "aleya": 5,
+        "inicio": 74.3
+      },
+      {
+        "aleya": 6,
+        "inicio": 87.94
+      },
+      {
+        "aleya": 7,
+        "inicio": 110.32
+      },
+      {
+        "aleya": 8,
+        "inicio": 128.98
+      },
+      {
+        "aleya": 9,
+        "inicio": 146.18
+      },
+      {
+        "aleya": 10,
+        "inicio": 162.16
+      },
+      {
+        "aleya": 11,
+        "inicio": 181.44
+      },
+      {
+        "aleya": 12,
+        "inicio": 196.4
+      },
+      {
+        "aleya": 13,
+        "inicio": 209.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 231.2
+      },
+      {
+        "aleya": 15,
+        "inicio": 244.34
+      },
+      {
+        "aleya": 16,
+        "inicio": 282.76
+      },
+      {
+        "aleya": 17,
+        "inicio": 301.5
+      },
+      {
+        "aleya": 18,
+        "inicio": 332.4
+      },
+      {
+        "aleya": 19,
+        "inicio": 341.68
+      },
+      {
+        "aleya": 20,
+        "inicio": 358.64
+      },
+      {
+        "aleya": 21,
+        "inicio": 371.06
+      },
+      {
+        "aleya": 22,
+        "inicio": 379.18
+      },
+      {
+        "aleya": 23,
+        "inicio": 395.12
+      },
+      {
+        "aleya": 24,
+        "inicio": 402.24
+      },
+      {
+        "aleya": 25,
+        "inicio": 411.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 441.6
+      },
+      {
+        "aleya": 27,
+        "inicio": 457.2
+      },
+      {
+        "aleya": 28,
+        "inicio": 470.7
+      },
+      {
+        "aleya": 29,
+        "inicio": 485.52
+      },
+      {
+        "aleya": 30,
+        "inicio": 497.74
+      },
+      {
+        "aleya": 31,
+        "inicio": 514.74
+      },
+      {
+        "aleya": 32,
+        "inicio": 523.7
+      },
+      {
+        "aleya": 33,
+        "inicio": 538.9
+      },
+      {
+        "aleya": 34,
+        "inicio": 544.66
+      },
+      {
+        "aleya": 35,
+        "inicio": 558.2
+      },
+      {
+        "aleya": 36,
+        "inicio": 572.7
+      },
+      {
+        "aleya": 37,
+        "inicio": 587.22
+      },
+      {
+        "aleya": 38,
+        "inicio": 606.6
+      },
+      {
+        "aleya": 39,
+        "inicio": 622.66
+      },
+      {
+        "aleya": 40,
+        "inicio": 633.48
+      },
+      {
+        "aleya": 41,
+        "inicio": 646.52
+      },
+      {
+        "aleya": 42,
+        "inicio": 655.68
+      },
+      {
+        "aleya": 43,
+        "inicio": 667.2
+      },
+      {
+        "aleya": 44,
+        "inicio": 681.56
+      },
+      {
+        "aleya": 45,
+        "inicio": 700.62
+      },
+      {
+        "aleya": 46,
+        "inicio": 703.42
+      },
+      {
+        "aleya": 47,
+        "inicio": 714.76
+      },
+      {
+        "aleya": 48,
+        "inicio": 727.88
+      },
+      {
+        "aleya": 49,
+        "inicio": 735.76
+      },
+      {
+        "aleya": 50,
+        "inicio": 744.44
+      },
+      {
+        "aleya": 51,
+        "inicio": 757.76
+      },
+      {
+        "aleya": 52,
+        "inicio": 764.04
+      },
+      {
+        "aleya": 53,
+        "inicio": 778.14
+      },
+      {
+        "aleya": 54,
+        "inicio": 790.14
+      },
+      {
+        "aleya": 55,
+        "inicio": 792.82
+      },
+      {
+        "aleya": 56,
+        "inicio": 809.96
+      },
+      {
+        "aleya": 57,
+        "inicio": 826.28
+      },
+      {
+        "aleya": 58,
+        "inicio": 844.68
+      },
+      {
+        "aleya": 59,
+        "inicio": 862.74
+      },
+      {
+        "aleya": 60,
+        "inicio": 872.94
+      },
+      {
+        "aleya": 61,
+        "inicio": 885.74
+      },
+      {
+        "aleya": 62,
+        "inicio": 907.52
+      },
+      {
+        "aleya": 63,
+        "inicio": 925.2
+      },
+      {
+        "aleya": 64,
+        "inicio": 937.86
+      },
+      {
+        "aleya": 65,
+        "inicio": 953.78
+      },
+      {
+        "aleya": 66,
+        "inicio": 968.92
+      },
+      {
+        "aleya": 67,
+        "inicio": 981.42
+      },
+      {
+        "aleya": 68,
+        "inicio": 1000.74
+      },
+      {
+        "aleya": 69,
+        "inicio": 1019.9
+      },
+      {
+        "aleya": 70,
+        "inicio": 1044.48
+      },
+      {
+        "aleya": 71,
+        "inicio": 1062.64
+      },
+      {
+        "aleya": 72,
+        "inicio": 1079.86
+      },
+      {
+        "aleya": 73,
+        "inicio": 1090.24
+      },
+      {
+        "aleya": 74,
+        "inicio": 1117.74
+      },
+      {
+        "aleya": 75,
+        "inicio": 1147.74
+      },
+      {
+        "aleya": 76,
+        "inicio": 1165.36
+      },
+      {
+        "aleya": 77,
+        "inicio": 1178.5
+      },
+      {
+        "aleya": 78,
+        "inicio": 1193.66
+      },
+      {
+        "aleya": 79,
+        "inicio": 1211.78
+      },
+      {
+        "aleya": 80,
+        "inicio": 1219.94
+      },
+      {
+        "aleya": 81,
+        "inicio": 1243.76
+      },
+      {
+        "aleya": 82,
+        "inicio": 1253.72
+      },
+      {
+        "aleya": 83,
+        "inicio": 1264.96
+      },
+      {
+        "aleya": 84,
+        "inicio": 1275.0
+      },
+      {
+        "aleya": 85,
+        "inicio": 1293.28
+      },
+      {
+        "aleya": 86,
+        "inicio": 1312.3
+      },
+      {
+        "aleya": 87,
+        "inicio": 1325.3
+      },
+      {
+        "aleya": 88,
+        "inicio": 1336.44
+      },
+      {
+        "aleya": 89,
+        "inicio": 1355.02
+      },
+      {
+        "aleya": 90,
+        "inicio": 1383.12
+      },
+      {
+        "aleya": 91,
+        "inicio": 1407.0
+      },
+      {
+        "aleya": 92,
+        "inicio": 1420.44
+      },
+      {
+        "aleya": 93,
+        "inicio": 1431.94
+      },
+      {
+        "aleya": 94,
+        "inicio": 1452.94
+      },
+      {
+        "aleya": 95,
+        "inicio": 1467.96
+      },
+      {
+        "aleya": 96,
+        "inicio": 1486.3
+      },
+      {
+        "aleya": 97,
+        "inicio": 1498.84
+      },
+      {
+        "aleya": 98,
+        "inicio": 1514.08
+      },
+      {
+        "aleya": 99,
+        "inicio": 1531.04
+      },
+      {
+        "aleya": 100,
+        "inicio": 1547.7
+      },
+      {
+        "aleya": 101,
+        "inicio": 1575.9
+      },
+      {
+        "aleya": 102,
+        "inicio": 1590.8
+      },
+      {
+        "aleya": 103,
+        "inicio": 1613.2
+      },
+      {
+        "aleya": 104,
+        "inicio": 1628.0
+      },
+      {
+        "aleya": 105,
+        "inicio": 1636.96
+      },
+      {
+        "aleya": 106,
+        "inicio": 1656.46
+      },
+      {
+        "aleya": 107,
+        "inicio": 1671.14
+      },
+      {
+        "aleya": 108,
+        "inicio": 1694.22
+      },
+      {
+        "aleya": 109,
+        "inicio": 1713.78
+      },
+      {
+        "aleya": 110,
+        "inicio": 1727.98
+      },
+      {
+        "aleya": 111,
+        "inicio": 1741.72
+      },
+      {
+        "aleya": 112,
+        "inicio": 1762.22
+      },
+      {
+        "aleya": 113,
+        "inicio": 1770.18
+      },
+      {
+        "aleya": 114,
+        "inicio": 1798.16
+      },
+      {
+        "aleya": 115,
+        "inicio": 1825.12
+      },
+      {
+        "aleya": 116,
+        "inicio": 1847.0
+      },
+      {
+        "aleya": 117,
+        "inicio": 1877.0
+      },
+      {
+        "aleya": 118,
+        "inicio": 1894.34
+      },
+      {
+        "aleya": 119,
+        "inicio": 1911.92
+      },
+      {
+        "aleya": 120,
+        "inicio": 1936.64
+      },
+      {
+        "aleya": 121,
+        "inicio": 1957.3
+      },
+      {
+        "aleya": 122,
+        "inicio": 1967.42
+      },
+      {
+        "aleya": 123,
+        "inicio": 1981.42
+      },
+      {
+        "aleya": 124,
+        "inicio": 1993.38
+      },
+      {
+        "aleya": 125,
+        "inicio": 2003.04
+      },
+      {
+        "aleya": 126,
+        "inicio": 2017.92
+      },
+      {
+        "aleya": 127,
+        "inicio": 2039.74
+      },
+      {
+        "aleya": 128,
+        "inicio": 2052.68
+      },
+      {
+        "aleya": 129,
+        "inicio": 2069.66
+      },
+      {
+        "aleya": 130,
+        "inicio": 2077.22
+      },
+      {
+        "aleya": 131,
+        "inicio": 2090.5
+      },
+      {
+        "aleya": 132,
+        "inicio": 2106.08
+      },
+      {
+        "aleya": 133,
+        "inicio": 2119.12
+      },
+      {
+        "aleya": 134,
+        "inicio": 2131.06
+      },
+      {
+        "aleya": 135,
+        "inicio": 2139.02
+      },
+      {
+        "aleya": 136,
+        "inicio": 2163.32
+      },
+      {
+        "aleya": 137,
+        "inicio": 2176.4
+      },
+      {
+        "aleya": 138,
+        "inicio": 2189.14
+      },
+      {
+        "aleya": 139,
+        "inicio": 2198.12
+      },
+      {
+        "aleya": 140,
+        "inicio": 2216.3
+      },
+      {
+        "aleya": 141,
+        "inicio": 2235.42
+      },
+      {
+        "aleya": 142,
+        "inicio": 2251.8
+      },
+      {
+        "aleya": 143,
+        "inicio": 2263.32
+      },
+      {
+        "aleya": 144,
+        "inicio": 2277.34
+      },
+      {
+        "aleya": 145,
+        "inicio": 2296.5
+      },
+      {
+        "aleya": 146,
+        "inicio": 2306.44
+      },
+      {
+        "aleya": 147,
+        "inicio": 2314.44
+      },
+      {
+        "aleya": 148,
+        "inicio": 2329.44
+      },
+      {
+        "aleya": 149,
+        "inicio": 2340.94
+      },
+      {
+        "aleya": 150,
+        "inicio": 2350.54
+      },
+      {
+        "aleya": 151,
+        "inicio": 2370.96
+      },
+      {
+        "aleya": 152,
+        "inicio": 2381.18
+      },
+      {
+        "aleya": 153,
+        "inicio": 2391.06
+      },
+      {
+        "aleya": 154,
+        "inicio": 2406.82
+      },
+      {
+        "aleya": 155,
+        "inicio": 2416.72
+      },
+      {
+        "aleya": 156,
+        "inicio": 2432.72
+      },
+      {
+        "aleya": 157,
+        "inicio": 2448.72
+      },
+      {
+        "aleya": 158,
+        "inicio": 2465.34
+      },
+      {
+        "aleya": 159,
+        "inicio": 2473.28
+      },
+      {
+        "aleya": 160,
+        "inicio": 2488.24
+      },
+      {
+        "aleya": 161,
+        "inicio": 2514.12
+      },
+      {
+        "aleya": 162,
+        "inicio": 2526.12
+      },
+      {
+        "aleya": 163,
+        "inicio": 2542.98
+      },
+      {
+        "aleya": 164,
+        "inicio": 2559.9
+      },
+      {
+        "aleya": 165,
+        "inicio": 2572.6
+      },
+      {
+        "aleya": 166,
+        "inicio": 2584.92
+      },
+      {
+        "aleya": 167,
+        "inicio": 2596.78
+      },
+      {
+        "aleya": 168,
+        "inicio": 2612.58
+      },
+      {
+        "aleya": 169,
+        "inicio": 2628.58
+      },
+      {
+        "aleya": 170,
+        "inicio": 2651.56
+      },
+      {
+        "aleya": 171,
+        "inicio": 2663.82
+      },
+      {
+        "aleya": 172,
+        "inicio": 2670.62
+      },
+      {
+        "aleya": 173,
+        "inicio": 2678.38
+      },
+      {
+        "aleya": 174,
+        "inicio": 2691.38
+      },
+      {
+        "aleya": 175,
+        "inicio": 2706.6
+      },
+      {
+        "aleya": 176,
+        "inicio": 2714.3
+      },
+      {
+        "aleya": 177,
+        "inicio": 2731.82
+      },
+      {
+        "aleya": 178,
+        "inicio": 2749.08
+      },
+      {
+        "aleya": 179,
+        "inicio": 2766.38
+      },
+      {
+        "aleya": 180,
+        "inicio": 2778.26
+      },
+      {
+        "aleya": 181,
+        "inicio": 2800.8
+      },
+      {
+        "aleya": 182,
+        "inicio": 2816.9
+      },
+      {
+        "aleya": 183,
+        "inicio": 2829.9
+      },
+      {
+        "aleya": 184,
+        "inicio": 2846.24
+      },
+      {
+        "aleya": 185,
+        "inicio": 2853.68
+      },
+      {
+        "aleya": 186,
+        "inicio": 2863.98
+      },
+      {
+        "aleya": 187,
+        "inicio": 2876.72
+      },
+      {
+        "aleya": 188,
+        "inicio": 2889.34
+      },
+      {
+        "aleya": 189,
+        "inicio": 2904.98
+      },
+      {
+        "aleya": 190,
+        "inicio": 2914.9
+      },
+      {
+        "aleya": 191,
+        "inicio": 2928.36
+      },
+      {
+        "aleya": 192,
+        "inicio": 2935.28
+      },
+      {
+        "aleya": 193,
+        "inicio": 2946.06
+      },
+      {
+        "aleya": 194,
+        "inicio": 2959.06
+      },
+      {
+        "aleya": 195,
+        "inicio": 2972.42
+      },
+      {
+        "aleya": 196,
+        "inicio": 2978.36
+      },
+      {
+        "aleya": 197,
+        "inicio": 2992.2
+      },
+      {
+        "aleya": 198,
+        "inicio": 2998.98
+      },
+      {
+        "aleya": 199,
+        "inicio": 3007.66
+      },
+      {
+        "aleya": 200,
+        "inicio": 3015.5
+      },
+      {
+        "aleya": 201,
+        "inicio": 3025.0
+      },
+      {
+        "aleya": 202,
+        "inicio": 3031.18
+      },
+      {
+        "aleya": 203,
+        "inicio": 3046.48
+      },
+      {
+        "aleya": 204,
+        "inicio": 3056.96
+      },
+      {
+        "aleya": 205,
+        "inicio": 3066.56
+      },
+      {
+        "aleya": 206,
+        "inicio": 3078.44
+      },
+      {
+        "aleya": 207,
+        "inicio": 3090.24
+      },
+      {
+        "aleya": 208,
+        "inicio": 3103.94
+      },
+      {
+        "aleya": 209,
+        "inicio": 3119.46
+      },
+      {
+        "aleya": 210,
+        "inicio": 3132.06
+      },
+      {
+        "aleya": 211,
+        "inicio": 3148.26
+      },
+      {
+        "aleya": 212,
+        "inicio": 3168.8
+      },
+      {
+        "aleya": 213,
+        "inicio": 3179.24
+      },
+      {
+        "aleya": 214,
+        "inicio": 3191.74
+      },
+      {
+        "aleya": 215,
+        "inicio": 3205.14
+      },
+      {
+        "aleya": 216,
+        "inicio": 3218.58
+      },
+      {
+        "aleya": 217,
+        "inicio": 3233.1
+      },
+      {
+        "aleya": 218,
+        "inicio": 3253.92
+      },
+      {
+        "aleya": 219,
+        "inicio": 3273.16
+      },
+      {
+        "aleya": 220,
+        "inicio": 3288.16
+      },
+      {
+        "aleya": 221,
+        "inicio": 3302.52
+      },
+      {
+        "aleya": 222,
+        "inicio": 3313.52
+      },
+      {
+        "aleya": 223,
+        "inicio": 3325.38
+      },
+      {
+        "aleya": 224,
+        "inicio": 3333.14
+      },
+      {
+        "aleya": 225,
+        "inicio": 3351.42
+      },
+      {
+        "aleya": 226,
+        "inicio": 3369.7
+      },
+      {
+        "aleya": 227,
+        "inicio": 3383.8
+      },
+      {
+        "aleya": 228,
+        "inicio": 3405.84
+      },
+      {
+        "aleya": 229,
+        "inicio": 3423.76
+      },
+      {
+        "aleya": 230,
+        "inicio": 3439.12
+      },
+      {
+        "aleya": 231,
+        "inicio": 3456.04
+      },
+      {
+        "aleya": 232,
+        "inicio": 3464.9
+      },
+      {
+        "aleya": 233,
+        "inicio": 3492.56
+      },
+      {
+        "aleya": 234,
+        "inicio": 3517.42
+      },
+      {
+        "aleya": 235,
+        "inicio": 3542.84
+      },
+      {
+        "aleya": 236,
+        "inicio": 3565.98
+      },
+      {
+        "aleya": 237,
+        "inicio": 3579.32
+      },
+      {
+        "aleya": 238,
+        "inicio": 3615.08
+      },
+      {
+        "aleya": 239,
+        "inicio": 3624.94
+      },
+      {
+        "aleya": 240,
+        "inicio": 3646.36
+      },
+      {
+        "aleya": 241,
+        "inicio": 3670.16
+      },
+      {
+        "aleya": 242,
+        "inicio": 3692.92
+      },
+      {
+        "aleya": 243,
+        "inicio": 3722.6
+      },
+      {
+        "aleya": 244,
+        "inicio": 3749.02
+      },
+      {
+        "aleya": 245,
+        "inicio": 3773.82
+      },
+      {
+        "aleya": 246,
+        "inicio": 3789.56
+      },
+      {
+        "aleya": 247,
+        "inicio": 3805.88
+      },
+      {
+        "aleya": 248,
+        "inicio": 3824.14
+      },
+      {
+        "aleya": 249,
+        "inicio": 3840.98
+      },
+      {
+        "aleya": 250,
+        "inicio": 3864.1
+      },
+      {
+        "aleya": 251,
+        "inicio": 3885.1
+      },
+      {
+        "aleya": 252,
+        "inicio": 3907.96
+      },
+      {
+        "aleya": 253,
+        "inicio": 3933.38
+      },
+      {
+        "aleya": 254,
+        "inicio": 3951.16
+      },
+      {
+        "aleya": 255,
+        "inicio": 3965.08
+      },
+      {
+        "aleya": 256,
+        "inicio": 3976.46
+      },
+      {
+        "aleya": 257,
+        "inicio": 4004.3
+      },
+      {
+        "aleya": 258,
+        "inicio": 4012.88
+      },
+      {
+        "aleya": 259,
+        "inicio": 4029.68
+      },
+      {
+        "aleya": 260,
+        "inicio": 4054.74
+      },
+      {
+        "aleya": 261,
+        "inicio": 4069.56
+      },
+      {
+        "aleya": 262,
+        "inicio": 4075.16
+      },
+      {
+        "aleya": 263,
+        "inicio": 4083.44
+      },
+      {
+        "aleya": 264,
+        "inicio": 4105.68
+      },
+      {
+        "aleya": 265,
+        "inicio": 4107.68
+      },
+      {
+        "aleya": 266,
+        "inicio": 4109.68
+      },
+      {
+        "aleya": 267,
+        "inicio": 4111.68
+      },
+      {
+        "aleya": 268,
+        "inicio": 4113.68
+      },
+      {
+        "aleya": 269,
+        "inicio": 4115.68
+      },
+      {
+        "aleya": 270,
+        "inicio": 4117.68
+      },
+      {
+        "aleya": 271,
+        "inicio": 4119.68
+      },
+      {
+        "aleya": 272,
+        "inicio": 4121.68
+      },
+      {
+        "aleya": 273,
+        "inicio": 4123.68
+      },
+      {
+        "aleya": 274,
+        "inicio": 4125.68
+      },
+      {
+        "aleya": 275,
+        "inicio": 4127.68
+      },
+      {
+        "aleya": 276,
+        "inicio": 4129.68
+      },
+      {
+        "aleya": 277,
+        "inicio": 4131.68
+      },
+      {
+        "aleya": 278,
+        "inicio": 4133.68
+      },
+      {
+        "aleya": 279,
+        "inicio": 4135.68
+      },
+      {
+        "aleya": 280,
+        "inicio": 4137.68
+      },
+      {
+        "aleya": 281,
+        "inicio": 4139.68
+      },
+      {
+        "aleya": 282,
+        "inicio": 4141.68
+      },
+      {
+        "aleya": 283,
+        "inicio": 4143.68
+      },
+      {
+        "aleya": 284,
+        "inicio": 4145.68
+      },
+      {
+        "aleya": 285,
+        "inicio": 4147.68
+      },
+      {
+        "aleya": 286,
+        "inicio": 4149.68
+      }
+    ],
+    "019": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 19.68
+      },
+      {
+        "aleya": 3,
+        "inicio": 26.48
+      },
+      {
+        "aleya": 4,
+        "inicio": 35.48
+      },
+      {
+        "aleya": 5,
+        "inicio": 54.6
+      },
+      {
+        "aleya": 6,
+        "inicio": 66.38
+      },
+      {
+        "aleya": 7,
+        "inicio": 92.32
+      },
+      {
+        "aleya": 8,
+        "inicio": 99.18
+      },
+      {
+        "aleya": 9,
+        "inicio": 116.96
+      },
+      {
+        "aleya": 10,
+        "inicio": 127.96
+      },
+      {
+        "aleya": 11,
+        "inicio": 153.68
+      },
+      {
+        "aleya": 12,
+        "inicio": 161.14
+      },
+      {
+        "aleya": 13,
+        "inicio": 172.14
+      },
+      {
+        "aleya": 14,
+        "inicio": 177.28
+      },
+      {
+        "aleya": 15,
+        "inicio": 203.74
+      },
+      {
+        "aleya": 16,
+        "inicio": 214.74
+      },
+      {
+        "aleya": 17,
+        "inicio": 226.28
+      },
+      {
+        "aleya": 18,
+        "inicio": 249.98
+      },
+      {
+        "aleya": 19,
+        "inicio": 262.72
+      },
+      {
+        "aleya": 20,
+        "inicio": 276.04
+      },
+      {
+        "aleya": 21,
+        "inicio": 288.48
+      },
+      {
+        "aleya": 22,
+        "inicio": 313.04
+      },
+      {
+        "aleya": 23,
+        "inicio": 332.62
+      },
+      {
+        "aleya": 24,
+        "inicio": 353.32
+      },
+      {
+        "aleya": 25,
+        "inicio": 380.5
+      },
+      {
+        "aleya": 26,
+        "inicio": 410.48
+      },
+      {
+        "aleya": 27,
+        "inicio": 431.74
+      },
+      {
+        "aleya": 28,
+        "inicio": 458.1
+      },
+      {
+        "aleya": 29,
+        "inicio": 498.52
+      },
+      {
+        "aleya": 30,
+        "inicio": 499.92
+      },
+      {
+        "aleya": 31,
+        "inicio": 510.52
+      },
+      {
+        "aleya": 32,
+        "inicio": 520.18
+      },
+      {
+        "aleya": 33,
+        "inicio": 524.58
+      },
+      {
+        "aleya": 34,
+        "inicio": 533.44
+      },
+      {
+        "aleya": 35,
+        "inicio": 543.78
+      },
+      {
+        "aleya": 36,
+        "inicio": 558.1
+      },
+      {
+        "aleya": 37,
+        "inicio": 580.28
+      },
+      {
+        "aleya": 38,
+        "inicio": 594.8
+      },
+      {
+        "aleya": 39,
+        "inicio": 610.84
+      },
+      {
+        "aleya": 40,
+        "inicio": 628.12
+      },
+      {
+        "aleya": 41,
+        "inicio": 644.08
+      },
+      {
+        "aleya": 42,
+        "inicio": 659.64
+      },
+      {
+        "aleya": 43,
+        "inicio": 673.64
+      },
+      {
+        "aleya": 44,
+        "inicio": 687.64
+      },
+      {
+        "aleya": 45,
+        "inicio": 723.36
+      },
+      {
+        "aleya": 46,
+        "inicio": 738.24
+      },
+      {
+        "aleya": 47,
+        "inicio": 754.34
+      },
+      {
+        "aleya": 48,
+        "inicio": 771.76
+      },
+      {
+        "aleya": 49,
+        "inicio": 791.72
+      },
+      {
+        "aleya": 50,
+        "inicio": 823.3
+      },
+      {
+        "aleya": 51,
+        "inicio": 841.0
+      },
+      {
+        "aleya": 52,
+        "inicio": 855.22
+      },
+      {
+        "aleya": 53,
+        "inicio": 882.18
+      },
+      {
+        "aleya": 54,
+        "inicio": 902.54
+      },
+      {
+        "aleya": 55,
+        "inicio": 920.64
+      },
+      {
+        "aleya": 56,
+        "inicio": 941.38
+      },
+      {
+        "aleya": 57,
+        "inicio": 954.72
+      },
+      {
+        "aleya": 58,
+        "inicio": 965.58
+      },
+      {
+        "aleya": 59,
+        "inicio": 984.44
+      },
+      {
+        "aleya": 60,
+        "inicio": 1003.26
+      },
+      {
+        "aleya": 61,
+        "inicio": 1018.84
+      },
+      {
+        "aleya": 62,
+        "inicio": 1039.78
+      },
+      {
+        "aleya": 63,
+        "inicio": 1056.08
+      },
+      {
+        "aleya": 64,
+        "inicio": 1068.44
+      },
+      {
+        "aleya": 65,
+        "inicio": 1079.7
+      },
+      {
+        "aleya": 66,
+        "inicio": 1093.76
+      },
+      {
+        "aleya": 67,
+        "inicio": 1116.78
+      },
+      {
+        "aleya": 68,
+        "inicio": 1140.14
+      },
+      {
+        "aleya": 69,
+        "inicio": 1161.92
+      },
+      {
+        "aleya": 70,
+        "inicio": 1181.64
+      },
+      {
+        "aleya": 71,
+        "inicio": 1193.06
+      },
+      {
+        "aleya": 72,
+        "inicio": 1208.46
+      },
+      {
+        "aleya": 73,
+        "inicio": 1223.52
+      },
+      {
+        "aleya": 74,
+        "inicio": 1244.88
+      },
+      {
+        "aleya": 75,
+        "inicio": 1255.72
+      },
+      {
+        "aleya": 76,
+        "inicio": 1274.12
+      },
+      {
+        "aleya": 77,
+        "inicio": 1296.22
+      },
+      {
+        "aleya": 78,
+        "inicio": 1309.94
+      },
+      {
+        "aleya": 79,
+        "inicio": 1320.26
+      },
+      {
+        "aleya": 80,
+        "inicio": 1330.6
+      },
+      {
+        "aleya": 81,
+        "inicio": 1358.62
+      },
+      {
+        "aleya": 82,
+        "inicio": 1381.56
+      },
+      {
+        "aleya": 83,
+        "inicio": 1400.84
+      },
+      {
+        "aleya": 84,
+        "inicio": 1413.4
+      },
+      {
+        "aleya": 85,
+        "inicio": 1437.64
+      },
+      {
+        "aleya": 86,
+        "inicio": 1465.54
+      },
+      {
+        "aleya": 87,
+        "inicio": 1485.5
+      },
+      {
+        "aleya": 88,
+        "inicio": 1487.5
+      },
+      {
+        "aleya": 89,
+        "inicio": 1489.5
+      },
+      {
+        "aleya": 90,
+        "inicio": 1491.5
+      },
+      {
+        "aleya": 91,
+        "inicio": 1493.5
+      },
+      {
+        "aleya": 92,
+        "inicio": 1495.5
+      },
+      {
+        "aleya": 93,
+        "inicio": 1497.5
+      },
+      {
+        "aleya": 94,
+        "inicio": 1499.5
+      },
+      {
+        "aleya": 95,
+        "inicio": 1501.5
+      },
+      {
+        "aleya": 96,
+        "inicio": 1503.5
+      },
+      {
+        "aleya": 97,
+        "inicio": 1505.5
+      },
+      {
+        "aleya": 98,
+        "inicio": 1507.5
+      }
+    ],
+    "058": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      }
+    ],
+    "059": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      }
+    ],
+    "060": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      }
+    ],
+    "061": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      }
+    ],
+    "062": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      }
+    ],
+    "063": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      }
+    ],
+    "064": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      }
+    ],
+    "065": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      }
+    ],
+    "066": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 38.8
+      },
+      {
+        "aleya": 4,
+        "inicio": 52.7
+      },
+      {
+        "aleya": 5,
+        "inicio": 71.4
+      },
+      {
+        "aleya": 6,
+        "inicio": 78.46
+      },
+      {
+        "aleya": 7,
+        "inicio": 91.28
+      },
+      {
+        "aleya": 8,
+        "inicio": 105.64
+      },
+      {
+        "aleya": 9,
+        "inicio": 115.08
+      },
+      {
+        "aleya": 10,
+        "inicio": 128.38
+      },
+      {
+        "aleya": 11,
+        "inicio": 135.06
+      },
+      {
+        "aleya": 12,
+        "inicio": 145.82
+      }
+    ],
+    "067": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 3.5
+      },
+      {
+        "aleya": 3,
+        "inicio": 5.5
+      },
+      {
+        "aleya": 4,
+        "inicio": 7.5
+      },
+      {
+        "aleya": 5,
+        "inicio": 9.5
+      },
+      {
+        "aleya": 6,
+        "inicio": 11.5
+      },
+      {
+        "aleya": 7,
+        "inicio": 13.5
+      },
+      {
+        "aleya": 8,
+        "inicio": 15.5
+      },
+      {
+        "aleya": 9,
+        "inicio": 17.5
+      },
+      {
+        "aleya": 10,
+        "inicio": 19.5
+      },
+      {
+        "aleya": 11,
+        "inicio": 21.5
+      },
+      {
+        "aleya": 12,
+        "inicio": 23.5
+      },
+      {
+        "aleya": 13,
+        "inicio": 25.5
+      },
+      {
+        "aleya": 14,
+        "inicio": 27.5
+      },
+      {
+        "aleya": 15,
+        "inicio": 29.5
+      },
+      {
+        "aleya": 16,
+        "inicio": 31.5
+      },
+      {
+        "aleya": 17,
+        "inicio": 33.5
+      },
+      {
+        "aleya": 18,
+        "inicio": 35.5
+      },
+      {
+        "aleya": 19,
+        "inicio": 37.5
+      },
+      {
+        "aleya": 20,
+        "inicio": 39.5
+      },
+      {
+        "aleya": 21,
+        "inicio": 41.5
+      },
+      {
+        "aleya": 22,
+        "inicio": 43.5
+      },
+      {
+        "aleya": 23,
+        "inicio": 45.5
+      },
+      {
+        "aleya": 24,
+        "inicio": 47.5
+      },
+      {
+        "aleya": 25,
+        "inicio": 49.5
+      },
+      {
+        "aleya": 26,
+        "inicio": 51.5
+      },
+      {
+        "aleya": 27,
+        "inicio": 53.5
+      },
+      {
+        "aleya": 28,
+        "inicio": 55.5
+      },
+      {
+        "aleya": 29,
+        "inicio": 57.5
+      },
+      {
+        "aleya": 30,
+        "inicio": 59.5
+      }
+    ],
+    "068": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 80.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 82.0
+      },
+      {
+        "aleya": 43,
+        "inicio": 84.0
+      },
+      {
+        "aleya": 44,
+        "inicio": 86.0
+      },
+      {
+        "aleya": 45,
+        "inicio": 88.0
+      },
+      {
+        "aleya": 46,
+        "inicio": 90.0
+      },
+      {
+        "aleya": 47,
+        "inicio": 92.0
+      },
+      {
+        "aleya": 48,
+        "inicio": 94.0
+      },
+      {
+        "aleya": 49,
+        "inicio": 96.0
+      },
+      {
+        "aleya": 50,
+        "inicio": 98.0
+      },
+      {
+        "aleya": 51,
+        "inicio": 100.0
+      },
+      {
+        "aleya": 52,
+        "inicio": 102.0
+      }
+    ],
+    "069": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 80.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 82.0
+      },
+      {
+        "aleya": 43,
+        "inicio": 84.0
+      },
+      {
+        "aleya": 44,
+        "inicio": 86.0
+      },
+      {
+        "aleya": 45,
+        "inicio": 88.0
+      },
+      {
+        "aleya": 46,
+        "inicio": 90.0
+      },
+      {
+        "aleya": 47,
+        "inicio": 92.0
+      },
+      {
+        "aleya": 48,
+        "inicio": 94.0
+      },
+      {
+        "aleya": 49,
+        "inicio": 96.0
+      },
+      {
+        "aleya": 50,
+        "inicio": 98.0
+      },
+      {
+        "aleya": 51,
+        "inicio": 100.0
+      },
+      {
+        "aleya": 52,
+        "inicio": 102.0
+      }
+    ],
+    "070": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 80.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 82.0
+      },
+      {
+        "aleya": 43,
+        "inicio": 84.0
+      },
+      {
+        "aleya": 44,
+        "inicio": 86.0
+      }
+    ],
+    "071": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      }
+    ],
+    "072": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      }
+    ],
+    "073": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      }
+    ],
+    "074": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 80.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 82.0
+      },
+      {
+        "aleya": 43,
+        "inicio": 84.0
+      },
+      {
+        "aleya": 44,
+        "inicio": 86.0
+      },
+      {
+        "aleya": 45,
+        "inicio": 88.0
+      },
+      {
+        "aleya": 46,
+        "inicio": 90.0
+      },
+      {
+        "aleya": 47,
+        "inicio": 92.0
+      },
+      {
+        "aleya": 48,
+        "inicio": 94.0
+      },
+      {
+        "aleya": 49,
+        "inicio": 96.0
+      },
+      {
+        "aleya": 50,
+        "inicio": 98.0
+      },
+      {
+        "aleya": 51,
+        "inicio": 100.0
+      },
+      {
+        "aleya": 52,
+        "inicio": 102.0
+      },
+      {
+        "aleya": 53,
+        "inicio": 104.0
+      },
+      {
+        "aleya": 54,
+        "inicio": 106.0
+      },
+      {
+        "aleya": 55,
+        "inicio": 108.0
+      },
+      {
+        "aleya": 56,
+        "inicio": 110.0
+      }
+    ],
+    "075": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      }
+    ],
+    "076": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      }
+    ],
+    "077": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 8.54
+      },
+      {
+        "aleya": 4,
+        "inicio": 15.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 21.88
+      },
+      {
+        "aleya": 6,
+        "inicio": 28.44
+      },
+      {
+        "aleya": 7,
+        "inicio": 36.16
+      },
+      {
+        "aleya": 8,
+        "inicio": 48.16
+      },
+      {
+        "aleya": 9,
+        "inicio": 57.24
+      },
+      {
+        "aleya": 10,
+        "inicio": 69.24
+      },
+      {
+        "aleya": 11,
+        "inicio": 79.14
+      },
+      {
+        "aleya": 12,
+        "inicio": 91.14
+      },
+      {
+        "aleya": 13,
+        "inicio": 101.74
+      },
+      {
+        "aleya": 14,
+        "inicio": 108.74
+      },
+      {
+        "aleya": 15,
+        "inicio": 118.74
+      },
+      {
+        "aleya": 16,
+        "inicio": 127.32
+      },
+      {
+        "aleya": 17,
+        "inicio": 138.32
+      },
+      {
+        "aleya": 18,
+        "inicio": 146.32
+      },
+      {
+        "aleya": 19,
+        "inicio": 154.8
+      },
+      {
+        "aleya": 20,
+        "inicio": 169.8
+      },
+      {
+        "aleya": 21,
+        "inicio": 179.48
+      },
+      {
+        "aleya": 22,
+        "inicio": 195.48
+      },
+      {
+        "aleya": 23,
+        "inicio": 208.48
+      },
+      {
+        "aleya": 24,
+        "inicio": 215.12
+      },
+      {
+        "aleya": 25,
+        "inicio": 227.48
+      },
+      {
+        "aleya": 26,
+        "inicio": 235.94
+      },
+      {
+        "aleya": 27,
+        "inicio": 245.58
+      },
+      {
+        "aleya": 28,
+        "inicio": 252.1
+      },
+      {
+        "aleya": 29,
+        "inicio": 262.98
+      },
+      {
+        "aleya": 30,
+        "inicio": 268.24
+      },
+      {
+        "aleya": 31,
+        "inicio": 278.48
+      },
+      {
+        "aleya": 32,
+        "inicio": 289.72
+      },
+      {
+        "aleya": 33,
+        "inicio": 298.7
+      },
+      {
+        "aleya": 34,
+        "inicio": 305.64
+      },
+      {
+        "aleya": 35,
+        "inicio": 321.64
+      },
+      {
+        "aleya": 36,
+        "inicio": 328.36
+      },
+      {
+        "aleya": 37,
+        "inicio": 337.36
+      },
+      {
+        "aleya": 38,
+        "inicio": 344.36
+      },
+      {
+        "aleya": 39,
+        "inicio": 356.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 367.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 379.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 386.0
+      },
+      {
+        "aleya": 43,
+        "inicio": 395.0
+      },
+      {
+        "aleya": 44,
+        "inicio": 404.08
+      },
+      {
+        "aleya": 45,
+        "inicio": 421.08
+      },
+      {
+        "aleya": 46,
+        "inicio": 430.7
+      },
+      {
+        "aleya": 47,
+        "inicio": 443.02
+      },
+      {
+        "aleya": 48,
+        "inicio": 458.02
+      },
+      {
+        "aleya": 49,
+        "inicio": 466.02
+      },
+      {
+        "aleya": 50,
+        "inicio": 476.02
+      }
+    ],
+    "078": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 3.5
+      },
+      {
+        "aleya": 3,
+        "inicio": 5.5
+      },
+      {
+        "aleya": 4,
+        "inicio": 7.5
+      },
+      {
+        "aleya": 5,
+        "inicio": 9.5
+      },
+      {
+        "aleya": 6,
+        "inicio": 11.5
+      },
+      {
+        "aleya": 7,
+        "inicio": 13.5
+      },
+      {
+        "aleya": 8,
+        "inicio": 15.5
+      },
+      {
+        "aleya": 9,
+        "inicio": 17.5
+      },
+      {
+        "aleya": 10,
+        "inicio": 19.5
+      },
+      {
+        "aleya": 11,
+        "inicio": 21.5
+      },
+      {
+        "aleya": 12,
+        "inicio": 23.5
+      },
+      {
+        "aleya": 13,
+        "inicio": 25.5
+      },
+      {
+        "aleya": 14,
+        "inicio": 27.5
+      },
+      {
+        "aleya": 15,
+        "inicio": 29.5
+      },
+      {
+        "aleya": 16,
+        "inicio": 31.5
+      },
+      {
+        "aleya": 17,
+        "inicio": 33.5
+      },
+      {
+        "aleya": 18,
+        "inicio": 35.5
+      },
+      {
+        "aleya": 19,
+        "inicio": 37.5
+      },
+      {
+        "aleya": 20,
+        "inicio": 39.5
+      },
+      {
+        "aleya": 21,
+        "inicio": 41.5
+      },
+      {
+        "aleya": 22,
+        "inicio": 43.5
+      },
+      {
+        "aleya": 23,
+        "inicio": 45.5
+      },
+      {
+        "aleya": 24,
+        "inicio": 47.5
+      },
+      {
+        "aleya": 25,
+        "inicio": 49.5
+      },
+      {
+        "aleya": 26,
+        "inicio": 51.5
+      },
+      {
+        "aleya": 27,
+        "inicio": 53.5
+      },
+      {
+        "aleya": 28,
+        "inicio": 55.5
+      },
+      {
+        "aleya": 29,
+        "inicio": 57.5
+      },
+      {
+        "aleya": 30,
+        "inicio": 59.5
+      },
+      {
+        "aleya": 31,
+        "inicio": 61.5
+      },
+      {
+        "aleya": 32,
+        "inicio": 63.5
+      },
+      {
+        "aleya": 33,
+        "inicio": 65.5
+      },
+      {
+        "aleya": 34,
+        "inicio": 67.5
+      },
+      {
+        "aleya": 35,
+        "inicio": 69.5
+      },
+      {
+        "aleya": 36,
+        "inicio": 71.5
+      },
+      {
+        "aleya": 37,
+        "inicio": 73.5
+      },
+      {
+        "aleya": 38,
+        "inicio": 75.5
+      },
+      {
+        "aleya": 39,
+        "inicio": 77.5
+      },
+      {
+        "aleya": 40,
+        "inicio": 79.5
+      }
+    ],
+    "079": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 80.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 82.0
+      },
+      {
+        "aleya": 43,
+        "inicio": 84.0
+      },
+      {
+        "aleya": 44,
+        "inicio": 86.0
+      },
+      {
+        "aleya": 45,
+        "inicio": 88.0
+      },
+      {
+        "aleya": 46,
+        "inicio": 90.0
+      }
+    ],
+    "080": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      },
+      {
+        "aleya": 37,
+        "inicio": 72.0
+      },
+      {
+        "aleya": 38,
+        "inicio": 74.0
+      },
+      {
+        "aleya": 39,
+        "inicio": 76.0
+      },
+      {
+        "aleya": 40,
+        "inicio": 78.0
+      },
+      {
+        "aleya": 41,
+        "inicio": 80.0
+      },
+      {
+        "aleya": 42,
+        "inicio": 82.0
+      }
+    ],
+    "081": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      }
+    ],
+    "082": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      }
+    ],
+    "083": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      },
+      {
+        "aleya": 31,
+        "inicio": 60.0
+      },
+      {
+        "aleya": 32,
+        "inicio": 62.0
+      },
+      {
+        "aleya": 33,
+        "inicio": 64.0
+      },
+      {
+        "aleya": 34,
+        "inicio": 66.0
+      },
+      {
+        "aleya": 35,
+        "inicio": 68.0
+      },
+      {
+        "aleya": 36,
+        "inicio": 70.0
+      }
+    ],
+    "084": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      }
+    ],
+    "085": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      }
+    ],
+    "086": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      }
+    ],
+    "087": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      }
+    ],
+    "088": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      }
+    ],
+    "089": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      },
+      {
+        "aleya": 22,
+        "inicio": 42.0
+      },
+      {
+        "aleya": 23,
+        "inicio": 44.0
+      },
+      {
+        "aleya": 24,
+        "inicio": 46.0
+      },
+      {
+        "aleya": 25,
+        "inicio": 48.0
+      },
+      {
+        "aleya": 26,
+        "inicio": 50.0
+      },
+      {
+        "aleya": 27,
+        "inicio": 52.0
+      },
+      {
+        "aleya": 28,
+        "inicio": 54.0
+      },
+      {
+        "aleya": 29,
+        "inicio": 56.0
+      },
+      {
+        "aleya": 30,
+        "inicio": 58.0
+      }
+    ],
+    "090": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      }
+    ],
+    "091": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      }
+    ],
+    "092": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      },
+      {
+        "aleya": 20,
+        "inicio": 38.0
+      },
+      {
+        "aleya": 21,
+        "inicio": 40.0
+      }
+    ],
+    "093": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      }
+    ],
+    "094": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      }
+    ],
+    "095": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      }
+    ],
+    "096": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      },
+      {
+        "aleya": 12,
+        "inicio": 22.0
+      },
+      {
+        "aleya": 13,
+        "inicio": 24.0
+      },
+      {
+        "aleya": 14,
+        "inicio": 26.0
+      },
+      {
+        "aleya": 15,
+        "inicio": 28.0
+      },
+      {
+        "aleya": 16,
+        "inicio": 30.0
+      },
+      {
+        "aleya": 17,
+        "inicio": 32.0
+      },
+      {
+        "aleya": 18,
+        "inicio": 34.0
+      },
+      {
+        "aleya": 19,
+        "inicio": 36.0
+      }
+    ],
+    "097": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      }
+    ],
+    "098": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      }
+    ],
+    "099": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      }
+    ],
+    "100": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      }
+    ],
+    "101": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      },
+      {
+        "aleya": 10,
+        "inicio": 18.0
+      },
+      {
+        "aleya": 11,
+        "inicio": 20.0
+      }
+    ],
+    "102": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      }
+    ],
+    "103": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      }
+    ],
+    "104": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      },
+      {
+        "aleya": 8,
+        "inicio": 14.0
+      },
+      {
+        "aleya": 9,
+        "inicio": 16.0
+      }
+    ],
+    "105": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      }
+    ],
+    "106": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      }
+    ],
+    "107": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      },
+      {
+        "aleya": 7,
+        "inicio": 12.0
+      }
+    ],
+    "108": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      }
+    ],
+    "109": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      },
+      {
+        "aleya": 6,
+        "inicio": 10.0
+      }
+    ],
+    "110": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      }
+    ],
+    "111": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      }
+    ],
+    "112": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      }
+    ],
+    "113": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 2.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 4.0
+      },
+      {
+        "aleya": 4,
+        "inicio": 6.0
+      },
+      {
+        "aleya": 5,
+        "inicio": 8.0
+      }
+    ],
+    "114": [
+      {
+        "aleya": 1,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 2,
+        "inicio": 0.0
+      },
+      {
+        "aleya": 3,
+        "inicio": 6.88
+      },
+      {
+        "aleya": 4,
+        "inicio": 15.94
+      },
+      {
+        "aleya": 5,
+        "inicio": 24.16
+      },
+      {
+        "aleya": 6,
+        "inicio": 33.02
+      }
+    ]
   }
 }
