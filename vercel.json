@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/__/auth/:path*", "destination": "https://nubi-2bfb6.firebaseapp.com/__/auth/:path*" }
+  ]
+}
